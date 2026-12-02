@@ -1,0 +1,526 @@
+# Source verification
+
+Checked 2026-12-02 against live pages and eCFR (current through 2026-11-30). 2723 claims, 940 pages, 66 eCFR sections.
+
+| Kind | Results |
+|---|---|
+| name | verified: 47, words-found: 25, blocked: 19, not-found: 3, unreadable: 1, unreachable: 5 |
+| link | ok: 1206, blocked: 164, broken: 1, unreachable: 85 |
+| citation | verified: 280, blocked: 59, skipped: 29, not-found: 72, unreadable: 17, unreachable: 36 |
+| threshold | blocked: 25, numbers-found: 87, unreadable: 1, unreachable: 11 |
+| cfr | verified: 104 |
+| quote | verified: 137, unreachable: 5, blocked: 3 |
+| cfr-term | verified: 60 |
+| cfr-quote | verified: 239, other-paragraph: 2 |
+
+## Needs attention
+
+- **blocked** name · state:AK:agency · Alaska Department of Environmental Conservation (DEC) · HTTP 403 · https://dec.alaska.gov/air/air-permit/
+- **blocked** link · state:AK:agency-permits · Alaska Department of Environmental Conservation (DEC) permits page · HTTP 403 · https://dec.alaska.gov/air/air-permit/guidance/
+- **blocked** link · state:AK:program:Construction Permits · Construction Permits · HTTP 403 · https://dec.alaska.gov/air/air-permit/construction-minor-applications/
+- **blocked** citation · state:AK:program:Construction Permits · 18 AAC 50 · HTTP 403 · https://dec.alaska.gov/air/air-permit/construction-minor-applications/
+- **blocked** link · state:AK:program:Minor Source Specific (MSS) Permits · Minor Source Specific (MSS) Permits · HTTP 403 · https://dec.alaska.gov/air/air-permit/construction-minor-applications/
+- **blocked** citation · state:AK:program:Minor Source Specific (MSS) Permits · 18 AAC 50 · HTTP 403 · https://dec.alaska.gov/air/air-permit/construction-minor-applications/
+- **blocked** link · state:AK:program:General Permits · General Permits · HTTP 403 · https://dec.alaska.gov/air/air-permit/general-permits/
+- **blocked** threshold · state:AK:program:General Permits · MG3 and MG9 are listed as General Minor Permits (under 100 TPY); GP3 as a General Operation Permit (100 TPY to under 250 · HTTP 403 · https://dec.alaska.gov/air/air-permit/general-permits/
+- **blocked** citation · state:AK:program:General Permits · 18 AAC 50 · HTTP 403 · https://dec.alaska.gov/air/air-permit/general-permits/
+- **blocked** link · state:AK:program:Owner Requested Limit (ORL) · Owner Requested Limit (ORL) · HTTP 403 · https://dec.alaska.gov/air/air-permit/orl-pael-application/
+- **blocked** citation · state:AK:program:Owner Requested Limit (ORL) · 18 AAC 50.225 · HTTP 403 · https://dec.alaska.gov/air/air-permit/orl-pael-application/
+- **blocked** link · state:AK:program:Pre-Approved Emission Limits (PAEL) · Pre-Approved Emission Limits (PAEL) · HTTP 403 · https://dec.alaska.gov/air/air-permit/orl-pael-application/pael-notice-guidance/
+- **blocked** citation · state:AK:program:Pre-Approved Emission Limits (PAEL) · 18 AAC 50 · HTTP 403 · https://dec.alaska.gov/air/air-permit/orl-pael-application/pael-notice-guidance/
+- **blocked** link · state:AK:program:Operating Permits (Title V) · Operating Permits (Title V) · HTTP 403 · https://dec.alaska.gov/air/air-permit/operating-application/
+- **blocked** citation · state:AK:program:Operating Permits (Title V) · 18 AAC 50 · HTTP 403 · https://dec.alaska.gov/air/air-permit/operating-application/
+- **blocked** link · state:AK:program:Open Burn Approval · Open Burn Approval · HTTP 403 · https://dec.alaska.gov/air/air-permit/open-burn-application/
+- **blocked** link · state:AK:oil-gas:MG1: Oil and Gas Drill Rigs General Permit · MG1: Oil and Gas Drill Rigs General Permit · HTTP 403 · https://dec.alaska.gov/air/air-permit/general-permits/
+- **blocked** link · state:AK:oil-gas:Minor Source Specific permit (drilling rigs) · Minor Source Specific permit (drilling rigs) · HTTP 403 · https://dec.alaska.gov/air/air-permit/construction-minor-applications/
+- **blocked** link · state:AK:regulation · Air Quality Control (effective December 14, 2024) · HTTP 403 · https://dec.alaska.gov/media/b1kj1lr4/18-aac-50.pdf
+- **blocked** citation · state:AK:regulation · 18 AAC 50 · HTTP 403 · https://dec.alaska.gov/media/b1kj1lr4/18-aac-50.pdf
+- **blocked** link · state:AK:regulation · State Air Quality Control Plan · HTTP 403 · https://dec.alaska.gov/air/anpms/sip/
+- **blocked** citation · state:AK:regulation · Alaska SIP · HTTP 403 · https://dec.alaska.gov/air/anpms/sip/
+- **blocked** link · state:AK:guidance · Permit Application Guidance: Where to Start · HTTP 403 · https://dec.alaska.gov/air/air-permit/guidance/
+- **blocked** link · state:AK:guidance · Air Permit Policies · HTTP 403 · https://dec.alaska.gov/air/air-permit/policies
+- **blocked** link · state:AK:guidance · Standard Permit Conditions · HTTP 403 · https://dec.alaska.gov/air/air-permit/standard-conditions/
+- **blocked** link · state:AK:source · DEC Permit Application Guidance · HTTP 403 · https://dec.alaska.gov/air/air-permit/guidance/
+- **blocked** link · state:AK:source · DEC Air Permit Regulations · HTTP 403 · https://dec.alaska.gov/air/air-permit/permit-regulations/
+- **blocked** link · state:AK:epermitting · Air Online Services · HTTP 403 · https://dec.alaska.gov/applications/air/airtoolsweb/
+- **blocked** link · state:AK:fees · DEC Online Payment Center · HTTP 403 · https://dec.alaska.gov/applications/DAS/OPC/
+- **blocked** name · state:AZ:agency · Arizona Department of Environmental Quality (ADEQ) · HTTP 403 · https://azdeq.gov/air-permits-comp
+- **blocked** link · state:AZ:agency-permits · Arizona Department of Environmental Quality (ADEQ) permits page · HTTP 403 · https://www.azdeq.gov/node/6372
+- **blocked** name · state:AZ:local · Pinal County Air Quality Control District · HTTP 403 · http://www.pinalcountyaz.gov/AirQuality/Pages/home.aspx
+- **blocked** link · state:AZ:program:Air Quality Registration · Air Quality Registration · HTTP 403 · https://azdeq.gov/node/3446
+- **blocked** link · state:AZ:program:General Permits · General Permits · HTTP 403 · https://www.azdeq.gov/node/6372
+- **blocked** link · state:AZ:program:Class II Individual Permit · Class II Individual Permit · HTTP 403 · https://azdeq.gov/node/446
+- **blocked** citation · state:AZ:program:Class II Individual Permit · A.A.C. Title 18, Ch. 2, R18-2-302(B)(2) · HTTP 403 · https://azdeq.gov/node/446
+- **blocked** link · state:AZ:program:Class I Individual Permit (Title V) · Class I Individual Permit (Title V) · HTTP 403 · https://azdeq.gov/air-permit-classifications-defined
+- **blocked** threshold · state:AZ:program:Class I Individual Permit (Title V) · Per ADEQ: 100 tons/year or more of any criteria pollutant, 10 tons/year or more of any single HAP, or 25 tons/year or mo · HTTP 403 · https://azdeq.gov/air-permit-classifications-defined
+- **blocked** citation · state:AZ:program:Class I Individual Permit (Title V) · A.A.C. R18-2-302(B)(1); major source definition R18-2-101 · HTTP 403 · https://azdeq.gov/air-permit-classifications-defined
+- **blocked** link · state:AZ:program:PSD permit · PSD permit · HTTP 403 · https://azdeq.gov/air-permit-classifications-defined
+- **blocked** link · state:AZ:program:Nonattainment NSR permit · Nonattainment NSR permit · HTTP 403 · https://azdeq.gov/air-permit-classifications-defined
+- **blocked** link · state:AZ:regulation · Air Pollution Control (R18-2-101 definitions; R18-2-302 permit classes) · HTTP 403 · https://azdeq.gov/LawsAndRules
+- **blocked** citation · state:AZ:regulation · A.A.C. Title 18, Chapter 2 · HTTP 403 · https://azdeq.gov/LawsAndRules
+- **blocked** link · state:AZ:form · Class I Individual Permit Application · HTTP 403 · https://static.azdeq.gov/forms/classI_app.pdf
+- **blocked** link · state:AZ:form · Class II Individual Permit Application · HTTP 403 · https://static.azdeq.gov/forms/classII_app.pdf
+- **blocked** link · state:AZ:form · Air Quality Permit Determination Request · HTTP 403 · http://static.azdeq.gov/forms/aq_determination.pdf
+- **blocked** link · state:AZ:form · Air Quality Registration Application · HTTP 403 · https://legacy.azdeq.gov/environ/air/permits/download/reg_app.pdf
+- **blocked** link · state:AZ:form · Emissions Calculations Template · HTTP 403 · https://legacy.azdeq.gov/environ/air/permits/download/ect.xls
+- **blocked** link · state:AZ:form · ADEQ forms · HTTP 403 · https://azdeq.gov/forms
+- **blocked** link · state:AZ:guidance · Minor NSR Guidance · HTTP 403 · https://static.azdeq.gov/aqd/minor_nsr_guid.pdf
+- **blocked** link · state:AZ:guidance · Air Dispersion Modeling Guidelines · HTTP 403 · https://static.azdeq.gov/aqd/modeling_guidance.pdf
+- **blocked** link · state:AZ:guidance · Top 10 Tips for a Complete Air Permit Application · HTTP 403 · https://static.azdeq.gov/aqd/aqpermit_top10_pres.pdf
+- **blocked** link · state:AZ:guidance · Air Permit Classifications Defined · HTTP 403 · https://azdeq.gov/air-permit-classifications-defined
+- **blocked** link · state:AZ:source · ADEQ Air Quality Permitting (Compliance Assistance) · HTTP 403 · https://www.azdeq.gov/node/6372
+- **blocked** link · state:AZ:source · ADEQ Air Permit Classifications Defined · HTTP 403 · https://azdeq.gov/air-permit-classifications-defined
+- **blocked** link · state:AZ:source · ADEQ Individual Permits · HTTP 403 · https://azdeq.gov/node/446
+- **blocked** link · state:AZ:fees · Class I & II Schedule of Fees Summary · HTTP 403 · http://static.azdeq.gov/aqd/aqd_class_fees.pdf
+- **not-found** name · state:CA:local · 35 local air pollution control / air quality management districts · missing: management; page title: California Map for Local Air District Websites | California Air Resources Board · https://ww2.arb.ca.gov/california-map-local-air-district-websites
+- **not-found** citation · state:CT:program:New Source Review (NSR) permit · RCSA § 22a-174-3a · "22a-174-3" not on page · https://eregulations.ct.gov/eRegsPortal/Browse/RCSA/Title_22aSubtitle_22a-174Section_22a-174-3a/
+- **not-found** citation · state:CT:program:Permit-by-rule (equipment-specific) · RCSA § 22a-174-3b · "22a-174-3" not on page · https://eregulations.ct.gov/eRegsPortal/Browse/RCSA/Title_22aSubtitle_22a-174Section_22a-174-3b/
+- **not-found** citation · state:CT:program:Permit-by-rule (premises-wide limits) · RCSA § 22a-174-3c · "22a-174-3" not on page · https://eregulations.ct.gov/eRegsPortal/Browse/RCSA/Title_22aSubtitle_22a-174Section_22a-174-3c/
+- **not-found** citation · state:CT:program:Permit-by-rule: Combined Heat and Power · RCSA § 22a-174-3d · "22a-174-3" not on page · https://eregulations.ct.gov/eRegsPortal/Browse/RCSA/Title_22aSubtitle_22a-174Section_22a-174-3d/
+- **not-found** citation · state:CT:program:Title V alternatives (emissions caps) · RCSA §§ 22a-174-33a, 22a-174-33b · "22a-174-33" not on page · https://eregulations.ct.gov/eRegsPortal/Browse/RCSA/Title_22aSubtitle_22a-174Section_22a-174-33a/
+- **not-found** citation · state:CT:program:Nonattainment review (major NSR) · RCSA § 22a-174-3a · "22a-174-3" not on page · https://portal.ct.gov/DEEP/Air/Planning/Ozone/2008-Ozone-NAAQS-Reclassification
+- **not-found** citation · state:CT:regulation · RCSA § 22a-174-1 · "22a-174-1" not on page · https://eregulations.ct.gov/eRegsPortal/Browse/RCSA/Title_22aSubtitle_22a-174Section_22a-174-1/
+- **not-found** citation · state:CT:regulation · RCSA § 22a-174-3a · "22a-174-3" not on page · https://eregulations.ct.gov/eRegsPortal/Browse/RCSA/Title_22aSubtitle_22a-174Section_22a-174-3a/
+- **not-found** citation · state:CT:regulation · RCSA §§ 22a-174-3b to 3d · "22a-174-3" not on page · https://eregulations.ct.gov/eRegsPortal/Browse/RCSA/Title_22aSubtitle_22a-174Section_22a-174-3b/
+- **not-found** citation · state:CT:regulation · RCSA § 22a-174-33 · "22a-174-33" not on page · https://eregulations.ct.gov/eRegsPortal/Browse/RCSA/Title_22aSubtitle_22a-174Section_22a-174-33/
+- **not-found** citation · state:CT:regulation · RCSA §§ 22a-174-33a, 33b · "33" not on page · https://eregulations.ct.gov/eRegsPortal/Browse/RCSA/Title_22aSubtitle_22a-174Section_22a-174-33b/
+- **unreadable** citation · state:DE:program:Natural Minor Permit (Regulation 1102) · 7 DE Admin. Code 1102 · page text not readable (likely needs JavaScript) · https://regulations.delaware.gov/AdminCode/title7/1102
+- **unreadable** citation · state:DE:program:New Source Review / PSD (Regulation 1125) · 7 DE Admin. Code 1125 · page text not readable (likely needs JavaScript) · https://regulations.delaware.gov/AdminCode/title7/1125
+- **unreadable** citation · state:DE:program:Nonattainment NSR (Regulation 1125) · 7 DE Admin. Code 1125 · page text not readable (likely needs JavaScript) · https://regulations.delaware.gov/AdminCode/title7/1125
+- **unreadable** citation · state:DE:regulation · 7 DE Admin. Code 1101 · page text not readable (likely needs JavaScript) · https://regulations.delaware.gov/AdminCode/title7/1101
+- **unreadable** citation · state:DE:regulation · 7 DE Admin. Code 1102 · page text not readable (likely needs JavaScript) · https://regulations.delaware.gov/AdminCode/title7/1102
+- **unreadable** citation · state:DE:regulation · 7 DE Admin. Code 1125 · page text not readable (likely needs JavaScript) · https://regulations.delaware.gov/AdminCode/title7/1125
+- **unreadable** citation · state:DE:regulation · 7 DE Admin. Code 1130 · page text not readable (likely needs JavaScript) · https://regulations.delaware.gov/AdminCode/title7/1130
+- **unreadable** citation · state:DE:regulation · Title 7 Air Quality Regulations index · page text not readable (likely needs JavaScript) · https://regulations.delaware.gov/AdminCode/title7/
+- **not-found** citation · state:DC:program:New Source Review for sources affecting nonattainment areas (20 DCMR § 204) · 20 DCMR § 204 · "204" not on page · https://doee.dc.gov/node/7722
+- **not-found** citation · state:ID:program:Exemptions · IDAPA 58.01.01, Sections 220-223 · "220-223" not on page · https://www.deq.idaho.gov/permits/air-quality-permitting/
+- **not-found** citation · state:ID:program:Permit by Rule (PBR) · IDAPA 58.01.01, Sections 762-763 (dairy farms) and 795-797 (nonmetallic mineral processing plants) · "795-797" not on page · https://www.deq.idaho.gov/permits/air-quality-permitting/
+- **not-found** citation · state:ID:program:General Permits · IDAPA 58.01.01 · "58.01.01" not on page · https://www.deq.idaho.gov/permits/air-quality-permitting/
+- **not-found** citation · state:ID:program:Permit to Construct (PTC) · IDAPA 58.01.01, Sections 200-228 (Section 201) · "201" not on page · https://www.deq.idaho.gov/permits/air-quality-permitting/
+- **not-found** citation · state:ID:program:Tier II Operating Permit · IDAPA 58.01.01, Sections 400-409 · "400-409" not on page · https://www.deq.idaho.gov/permits/air-quality-permitting/
+- **not-found** citation · state:ID:program:Tier I Operating Permit (Title V) · IDAPA 58.01.01, Sections 300-386 · "300-386" not on page · https://www.deq.idaho.gov/permits/air-quality-permitting/
+- **not-found** name · state:IL:agency · Illinois Environmental Protection Agency (Illinois EPA) · missing: Protection; page title: Air Permits · https://epa.illinois.gov/topics/forms/air-permits.html
+- **blocked** name · state:IL:local · City of Chicago Department of Public Health · HTTP 403 · https://www.chicago.gov/city/en/depts/cdph/provdrs/healthy_communities/svcs/environmental-permits---regulation.html
+- **not-found** citation · state:IL:program:Registration of Smaller Sources (ROSS) · 35 Ill. Adm. Code 201.175 · "201.175" not on page · https://epa.illinois.gov/topics/forms/air-forms/lifetime.html
+- **not-found** citation · state:IL:program:Construction Permit · 35 Ill. Adm. Code 201.142-201.144 · "201.142-201.144" not on page · https://epa.illinois.gov/topics/forms/air-forms/state.html
+- **not-found** citation · state:IL:program:Lifetime State Operating Permit · Ill. Environmental Protection Act; 35 Ill. Adm. Code 201 · "201" not on page · https://epa.illinois.gov/topics/forms/air-forms/lifetime.html
+- **not-found** citation · state:IL:program:Clean Air Act Permit Program (CAAPP) · Ill. Environmental Protection Act § 39.5 · "39.5" not on page · https://epa.illinois.gov/topics/forms/air-forms/caapp.html
+- **not-found** citation · state:IN:program:Exemptions · 326 IAC 2 · "326" not on page · https://www.in.gov/idem/airpermit/information-about/exemptions
+- **not-found** citation · state:IN:program:Minor Source Operating Permit (MSOP) · 326 IAC 2-6.1 · "2-6.1" not on page · https://www.in.gov/idem/airpermit/information-about/operating-permits/
+- **not-found** citation · state:IN:program:Part 70 Operating Permit (Title V) · 326 IAC 2-7 · "2-7" not on page · https://www.in.gov/idem/airpermit/information-about/operating-permits/
+- **unreadable** citation · state:IN:regulation · 326 IAC 2 · page text not readable (likely needs JavaScript) · http://www.in.gov/legislative/iac/T03260/A00020.PDF
+- **blocked** name · state:IA:local · Linn County Health Department, Air Quality Division · HTTP 403 · https://www.linncountyiowa.gov/1429/Air-Quality
+- **blocked** name · state:IA:local · Polk County Public Works, Air Quality Division · HTTP 403 · https://www.polkcountyiowa.gov/public-works/air-quality/
+- **not-found** citation · state:IA:regulation · 567 IAC Chapters 21-33 · "21-33" not on page · http://www.legis.iowa.gov/law/administrativeRules/agencies
+- **blocked** name · state:KS:agency · Kansas Department of Health and Environment (KDHE) · HTTP 403 · https://www.kdhe.ks.gov/166/Air
+- **blocked** link · state:KS:agency-permits · Kansas Department of Health and Environment (KDHE) permits page · HTTP 403 · https://www.kdhe.ks.gov/313/Permitting
+- **blocked** link · state:KS:program:Construction Approval · Construction Approval · HTTP 403 · https://www.kdhe.ks.gov/DocumentCenter/View/532/Overview-of-Kansas-Air-Quality-Program-PDF
+- **blocked** threshold · state:KS:program:Construction Approval · Per KDHE overview (2016): PM 5 lb/hr; agricultural PM10 5 lb/hr; other PM10 2 lb/hr; SO2/SO3 2 lb/hr; CO 50 lb/24-hr; VO · HTTP 403 · https://www.kdhe.ks.gov/DocumentCenter/View/532/Overview-of-Kansas-Air-Quality-Program-PDF
+- **blocked** citation · state:KS:program:Construction Approval · K.A.R. 28-19-300(b) · HTTP 403 · https://www.kdhe.ks.gov/DocumentCenter/View/532/Overview-of-Kansas-Air-Quality-Program-PDF
+- **blocked** link · state:KS:program:State Construction Permit · State Construction Permit · HTTP 403 · https://www.kdhe.ks.gov/DocumentCenter/View/532/Overview-of-Kansas-Air-Quality-Program-PDF
+- **blocked** threshold · state:KS:program:State Construction Permit · Per KDHE overview (PTE, tons/yr): PM 25; PM10 15; agricultural PM/PM10 100; SO2/SO3 40; CO 100; VOC 40; NOx 40; lead 0.6 · HTTP 403 · https://www.kdhe.ks.gov/DocumentCenter/View/532/Overview-of-Kansas-Air-Quality-Program-PDF
+- **blocked** citation · state:KS:program:State Construction Permit · K.A.R. 28-19-300(a) · HTTP 403 · https://www.kdhe.ks.gov/DocumentCenter/View/532/Overview-of-Kansas-Air-Quality-Program-PDF
+- **blocked** link · state:KS:program:Class II Permits-by-Rule · Class II Permits-by-Rule · HTTP 403 · https://www.kdhe.ks.gov/313/Permitting
+- **blocked** citation · state:KS:program:Class II Permits-by-Rule · K.A.R. 28-19-500(b) series · HTTP 403 · https://www.kdhe.ks.gov/313/Permitting
+- **blocked** link · state:KS:program:Class II Operating Permit (FESOP) · Class II Operating Permit (FESOP) · HTTP 403 · https://www.kdhe.ks.gov/313/Permitting
+- **blocked** citation · state:KS:program:Class II Operating Permit (FESOP) · K.A.R. 28-19-500(b) · HTTP 403 · https://www.kdhe.ks.gov/313/Permitting
+- **blocked** link · state:KS:program:Prevention of Significant Deterioration · Prevention of Significant Deterioration · HTTP 403 · https://www.kdhe.ks.gov/DocumentCenter/View/532/Overview-of-Kansas-Air-Quality-Program-PDF
+- **blocked** threshold · state:KS:program:Prevention of Significant Deterioration · Per KDHE overview: major source 100 tons/yr PTE for listed categories, 250 tons/yr otherwise. Significance levels includ · HTTP 403 · https://www.kdhe.ks.gov/DocumentCenter/View/532/Overview-of-Kansas-Air-Quality-Program-PDF
+- **blocked** citation · state:KS:program:Prevention of Significant Deterioration · K.A.R. 28-19-350 · HTTP 403 · https://www.kdhe.ks.gov/DocumentCenter/View/532/Overview-of-Kansas-Air-Quality-Program-PDF
+- **blocked** link · state:KS:program:Class I Operating Permit (Title V) · Class I Operating Permit (Title V) · HTTP 403 · https://www.kdhe.ks.gov/DocumentCenter/View/532/Overview-of-Kansas-Air-Quality-Program-PDF
+- **blocked** threshold · state:KS:program:Class I Operating Permit (Title V) · Per KDHE overview: individual HAP 10 tons/yr or more; combined HAPs 25 tons/yr or more; any other regulated pollutant 10 · HTTP 403 · https://www.kdhe.ks.gov/DocumentCenter/View/532/Overview-of-Kansas-Air-Quality-Program-PDF
+- **blocked** citation · state:KS:program:Class I Operating Permit (Title V) · K.A.R. 28-19-500(a) · HTTP 403 · https://www.kdhe.ks.gov/DocumentCenter/View/532/Overview-of-Kansas-Air-Quality-Program-PDF
+- **blocked** link · state:KS:oil-gas:Gas Well Notification · Gas Well Notification · HTTP 403 · https://www.kdhe.ks.gov/313/Permitting
+- **blocked** citation · state:KS:oil-gas:Gas Well Notification · 40 CFR 60.5375(a) · HTTP 403 · https://www.kdhe.ks.gov/313/Permitting
+- **blocked** link · state:KS:oil-gas:Class II permit-by-rule: reciprocating engines · Class II permit-by-rule: reciprocating engines · HTTP 403 · https://www.kdhe.ks.gov/313/Permitting
+- **blocked** link · state:KS:form · Process/Equipment Description Forms · HTTP 403 · https://www.kdhe.ks.gov/339/Process-Equipment-Description-Forms
+- **blocked** link · state:KS:form · Permit and Approvals Information Sheet · HTTP 403 · https://www.kdhe.ks.gov/DocumentCenter/View/21165
+- **blocked** link · state:KS:form · Gasoline Dispensing Standard Construction Permit/Approval · HTTP 403 · https://www.kdhe.ks.gov/DocumentCenter/View/1223/Standard-Construction-Permit--Approval-for-Gasoline-Dispensing-Facilities-PDF
+- **blocked** link · state:KS:guidance · Overview of Kansas Air Quality Program (Rev. 8, 2016) · HTTP 403 · https://www.kdhe.ks.gov/DocumentCenter/View/532/Overview-of-Kansas-Air-Quality-Program-PDF
+- **blocked** link · state:KS:guidance · Air Construction Permit FAQs · HTTP 403 · https://www.kdhe.ks.gov/Faq.aspx?TID=22
+- **blocked** link · state:KS:guidance · Air Operating Permit FAQs · HTTP 403 · https://www.kdhe.ks.gov/Faq.aspx?TID=20
+- **blocked** link · state:KS:guidance · Air Permit Modeling · HTTP 403 · https://www.kdhe.ks.gov/333/Air-Permit-Modeling
+- **blocked** link · state:KS:guidance · Permit Technical Guidance · HTTP 403 · https://www.kdhe.ks.gov/335/Permit-Technical-Guidance-Information
+- **blocked** link · state:KS:source · KDHE Bureau of Air Permitting · HTTP 403 · https://www.kdhe.ks.gov/313/Permitting
+- **blocked** link · state:KS:source · KDHE Overview of Kansas Air Quality Program · HTTP 403 · https://www.kdhe.ks.gov/DocumentCenter/View/532/Overview-of-Kansas-Air-Quality-Program-PDF
+- **blocked** link · state:KS:epermitting · KEIMS (Kansas Environmental Information Management System) · HTTP 403 · https://www.kdhe.ks.gov/249/KS-Environmental-Information-Management-
+- **blocked** name · state:KY:local · Louisville Metro Air Pollution Control District · HTTP 403 · https://louisvilleky.gov/government/air-pollution-control-district/air-pollution-permits-and-compliance
+- **not-found** citation · state:LA:program:Regulatory permits (LAC 33:III Chapter 3) · LAC 33:III Chapter 3 (301-327) · "301-327" not on page · https://www.doa.la.gov/media/q4eanemv/33v03.docx
+- **not-found** citation · state:LA:program:Part 70 (Title V) Operating Permit · LAC 33:III.507; major source defined in LAC 33:III.502 · "33:III.502" not on page · https://www.deq.louisiana.gov/page/state-minor-source-permits
+- **unreadable** citation · state:ME:regulation · 06-096 CMR Chapter 115 · page text not readable (likely needs JavaScript) · https://www.maine.gov/sos/sites/maine.gov.sos/files/content/assets/096c115.doc
+- **not-found** citation · state:MD:program:Part 70 (Title V) Operating Permit · COMAR 26.11.03 · "26.11.03" not on page · https://mde.maryland.gov/programs/permits/documents/2008permitguide/arma/1.06.pdf
+- **blocked** name · state:MA:agency · Massachusetts Department of Environmental Protection (MassDEP) · HTTP 403 · https://www.mass.gov/info-details/how-to-participate-in-massdep-air-quality-permitting-decisions
+- **blocked** link · state:MA:agency-permits · Massachusetts Department of Environmental Protection (MassDEP) permits page · HTTP 403 · https://www.mass.gov/files/documents/2016/08/ow/aqpaguid.pdf
+- **blocked** link · state:MA:program:Plan Approval exemptions · Plan Approval exemptions · HTTP 403 · https://www.mass.gov/files/documents/2016/08/ow/aqpaguid.pdf
+- **blocked** citation · state:MA:program:Plan Approval exemptions · 310 CMR 7.02(2) · HTTP 403 · https://www.mass.gov/files/documents/2016/08/ow/aqpaguid.pdf
+- **blocked** link · state:MA:program:Permit-by-Rule · Permit-by-Rule · HTTP 403 · https://www.mass.gov/files/documents/2016/08/ow/aqpaguid.pdf
+- **blocked** citation · state:MA:program:Permit-by-Rule · 310 CMR 7.03 · HTTP 403 · https://www.mass.gov/files/documents/2016/08/ow/aqpaguid.pdf
+- **blocked** link · state:MA:program:Environmental Results Program (ERP) · Environmental Results Program (ERP) · HTTP 403 · https://www.mass.gov/files/documents/2016/08/ow/aqpaguid.pdf
+- **blocked** citation · state:MA:program:Environmental Results Program (ERP) · 310 CMR 7.26 · HTTP 403 · https://www.mass.gov/files/documents/2016/08/ow/aqpaguid.pdf
+- **blocked** link · state:MA:program:Plan Approval: Limited Plan Application (LPA) / Comprehensive Plan Application (CPA) · Plan Approval: Limited Plan Application (LPA) / Comprehensive Plan Application (CPA) · HTTP 403 · https://www.mass.gov/files/documents/2016/08/ow/aqpaguid.pdf
+- **blocked** citation · state:MA:program:Plan Approval: Limited Plan Application (LPA) / Comprehensive Plan Application (CPA) · 310 CMR 7.02(4) (LPA), 7.02(5) (CPA) · HTTP 403 · https://www.mass.gov/files/documents/2016/08/ow/aqpaguid.pdf
+- **blocked** link · state:MA:program:Nonattainment NSR · Nonattainment NSR · HTTP 403 · https://www.mass.gov/files/documents/2016/08/ow/aqpaguid.pdf
+- **blocked** citation · state:MA:program:Nonattainment NSR · 310 CMR 7.00 Appendix A · HTTP 403 · https://www.mass.gov/files/documents/2016/08/ow/aqpaguid.pdf
+- **blocked** link · state:MA:program:Title V Operating Permit · Title V Operating Permit · HTTP 403 · https://www.mass.gov/doc/general-instructions-operating-permits/download
+- **blocked** citation · state:MA:program:Title V Operating Permit · 310 CMR 7.00 Appendix C · HTTP 403 · https://www.mass.gov/doc/general-instructions-operating-permits/download
+- **blocked** link · state:MA:form · Operating Permit general instructions · HTTP 403 · https://www.mass.gov/doc/general-instructions-operating-permits/download
+- **blocked** link · state:MA:guidance · Plan Approval Overview & Applicability Tables (2011) · HTTP 403 · https://www.mass.gov/files/documents/2016/08/ow/aqpaguid.pdf
+- **blocked** link · state:MA:guidance · How to Participate in MassDEP Air Quality Permitting Decisions · HTTP 403 · https://www.mass.gov/info-details/how-to-participate-in-massdep-air-quality-permitting-decisions
+- **blocked** link · state:MA:guidance · Source Registration & Greenhouse Gas Reporting · HTTP 403 · https://www.mass.gov/guides/massdep-source-registration-greenhouse-gas-reporting
+- **blocked** link · state:MA:source · MassDEP Plan Approval Overview · HTTP 403 · https://www.mass.gov/files/documents/2016/08/ow/aqpaguid.pdf
+- **blocked** name · state:MI:agency · Michigan Department of Environment, Great Lakes, and Energy (EGLE) · HTTP 403 · https://www.michigan.gov/egle/about/organization/air-quality/air-permits/new-source-review
+- **blocked** link · state:MI:agency-permits · Michigan Department of Environment, Great Lakes, and Energy (EGLE) permits page · HTTP 403 · https://www.michigan.gov/egle/about/organization/air-quality/air-permits/new-source-review
+- **blocked** link · state:MI:program:PTI exemptions · PTI exemptions · HTTP 403 · https://www.michigan.gov/egle/-/media/Project/Websites/egle/Documents/Permits/AQD/PTI/Guidance/pti-exemption-booklet.pdf
+- **blocked** citation · state:MI:program:PTI exemptions · Mich. Admin. Code R 336.1280-336.1291 (Part 2) · HTTP 403 · https://www.michigan.gov/egle/-/media/Project/Websites/egle/Documents/Permits/AQD/PTI/Guidance/pti-exemption-booklet.pdf
+- **blocked** link · state:MI:program:General Permits to Install · General Permits to Install · HTTP 403 · https://www.michigan.gov/egle/about/organization/air-quality/air-permits/new-source-review/general-permits
+- **blocked** link · state:MI:program:Permit to Install (PTI) · Permit to Install (PTI) · HTTP 403 · https://www.michigan.gov/egle/about/organization/air-quality/air-permits/new-source-review
+- **blocked** citation · state:MI:program:Permit to Install (PTI) · Mich. Admin. Code R 336.1201 · HTTP 403 · https://www.michigan.gov/egle/about/organization/air-quality/air-permits/new-source-review
+- **blocked** link · state:MI:program:PSD (Part 18) · PSD (Part 18) · HTTP 403 · https://www.michigan.gov/egle/-/media/Project/Websites/egle/Documents/Regulatory-Assistance/Guidebooks/MI-Guide-to-Environmental-Regulations/MI-Guide-Environmental-Regulations-Ch1-Air.pdf
+- **blocked** threshold · state:MI:program:PSD (Part 18) · Per EGLE guide: major stationary source is 100 tpy or more of an NSR pollutant for listed categories, or 250 tpy or more · HTTP 403 · https://www.michigan.gov/egle/-/media/Project/Websites/egle/Documents/Regulatory-Assistance/Guidebooks/MI-Guide-to-Environmental-Regulations/MI-Guide-Environmental-Regulations-Ch1-Air.pdf
+- **blocked** citation · state:MI:program:PSD (Part 18) · Mich. Admin. Code Part 18 · HTTP 403 · https://www.michigan.gov/egle/-/media/Project/Websites/egle/Documents/Regulatory-Assistance/Guidebooks/MI-Guide-to-Environmental-Regulations/MI-Guide-Environmental-Regulations-Ch1-Air.pdf
+- **blocked** link · state:MI:program:Nonattainment NSR (Part 19) · Nonattainment NSR (Part 19) · HTTP 403 · https://www.michigan.gov/egle/-/media/Project/Websites/egle/Documents/Regulatory-Assistance/Guidebooks/MI-Guide-to-Environmental-Regulations/MI-Guide-Environmental-Regulations-Ch1-Air.pdf
+- **blocked** threshold · state:MI:program:Nonattainment NSR (Part 19) · Per EGLE guide (tpy): VOC and NOx 100 marginal/moderate, 50 serious, 25 severe, 10 extreme; PM10 100 moderate, 70 seriou · HTTP 403 · https://www.michigan.gov/egle/-/media/Project/Websites/egle/Documents/Regulatory-Assistance/Guidebooks/MI-Guide-to-Environmental-Regulations/MI-Guide-Environmental-Regulations-Ch1-Air.pdf
+- **blocked** citation · state:MI:program:Nonattainment NSR (Part 19) · Mich. Admin. Code Part 19 · HTTP 403 · https://www.michigan.gov/egle/-/media/Project/Websites/egle/Documents/Regulatory-Assistance/Guidebooks/MI-Guide-to-Environmental-Regulations/MI-Guide-Environmental-Regulations-Ch1-Air.pdf
+- **blocked** link · state:MI:program:Renewable Operating Permit (ROP) · Renewable Operating Permit (ROP) · HTTP 403 · https://www.michigan.gov/egle/-/media/Project/Websites/egle/Documents/Regulatory-Assistance/Guidebooks/MI-Guide-to-Environmental-Regulations/MI-Guide-Environmental-Regulations-Ch1-Air.pdf
+- **blocked** threshold · state:MI:program:Renewable Operating Permit (ROP) · Per EGLE guide: 100 tpy of any regulated air contaminant; 10 tpy single HAP; 25 tpy combined HAPs. · HTTP 403 · https://www.michigan.gov/egle/-/media/Project/Websites/egle/Documents/Regulatory-Assistance/Guidebooks/MI-Guide-to-Environmental-Regulations/MI-Guide-Environmental-Regulations-Ch1-Air.pdf
+- **blocked** citation · state:MI:program:Renewable Operating Permit (ROP) · Mich. Admin. Code R 336.1210-336.1218 · HTTP 403 · https://www.michigan.gov/egle/-/media/Project/Websites/egle/Documents/Regulatory-Assistance/Guidebooks/MI-Guide-to-Environmental-Regulations/MI-Guide-Environmental-Regulations-Ch1-Air.pdf
+- **blocked** link · state:MI:oil-gas:NESHAP initial notification: Oil and Natural Gas Production Facilities · NESHAP initial notification: Oil and Natural Gas Production Facilities · HTTP 403 · https://www.michigan.gov/egle/-/media/Project/Websites/egle/Documents/Forms/AQD/NESHAP/EQP3570-Initial-Notification-Report-NESHAP-Oil-and-Natural-Gas-Production-Facilities.pdf
+- **blocked** citation · state:MI:oil-gas:NESHAP initial notification: Oil and Natural Gas Production Facilities · 40 CFR 63 Subpart HH · HTTP 403 · https://www.michigan.gov/egle/-/media/Project/Websites/egle/Documents/Forms/AQD/NESHAP/EQP3570-Initial-Notification-Report-NESHAP-Oil-and-Natural-Gas-Production-Facilities.pdf
+- **blocked** link · state:MI:form · Permit Information Checklist (EQP3580) · HTTP 403 · https://www.michigan.gov/egle/-/media/Project/Websites/egle/Documents/Forms/ESD/EQP3580-Permit-Information-Checklist.pdf
+- **blocked** link · state:MI:form · General PTI description · HTTP 403 · https://www.michigan.gov/egle/-/media/Project/Websites/egle/Documents/Permits/AQD/PTI/General-PTIs/general-permits-description.pdf
+- **blocked** link · state:MI:guidance · Michigan Guide to Environmental Regulations, Ch. 1 Air · HTTP 403 · https://www.michigan.gov/egle/-/media/Project/Websites/egle/Documents/Regulatory-Assistance/Guidebooks/MI-Guide-to-Environmental-Regulations/MI-Guide-Environmental-Regulations-Ch1-Air.pdf
+- **blocked** link · state:MI:guidance · Permit to Install Exemption Handbook · HTTP 403 · https://www.michigan.gov/egle/-/media/Project/Websites/egle/Documents/Permits/AQD/PTI/Guidance/pti-exemption-booklet.pdf
+- **blocked** link · state:MI:guidance · Air quality facility-specific information · HTTP 403 · https://www.michigan.gov/egle/about/organization/air-quality/facility-specific-info
+- **blocked** link · state:MI:source · EGLE PTI / NSR · HTTP 403 · https://www.michigan.gov/egle/about/organization/air-quality/air-permits/new-source-review
+- **blocked** link · state:MI:source · EGLE General PTIs · HTTP 403 · https://www.michigan.gov/egle/about/organization/air-quality/air-permits/new-source-review/general-permits
+- **blocked** link · state:MI:source · EGLE Michigan Guide to Environmental Regulations (2024), Ch. 1 · HTTP 403 · https://www.michigan.gov/egle/-/media/Project/Websites/egle/Documents/Regulatory-Assistance/Guidebooks/MI-Guide-to-Environmental-Regulations/MI-Guide-Environmental-Regulations-Ch1-Air.pdf
+- **unreadable** name · state:MN:agency · Minnesota Pollution Control Agency (MPCA) · page text not readable (likely needs JavaScript) · https://www.pca.state.mn.us/business-with-us/air-permits
+- **unreadable** citation · state:MN:program:Insignificant facilities and conditionally exempt sources · Minn. R. ch. 7008 · page text not readable (likely needs JavaScript) · https://www.pca.state.mn.us/business-with-us/conditionally-exempt-sources
+- **not-found** citation · state:MN:program:Registration Permits (incl. Option D) · Minn. R. ch. 7007 · "7007" not on page · https://www.pca.state.mn.us/business-with-us/air-registration-permits
+- **unreadable** threshold · state:MN:program:Capped Emission Permit · Per MPCA: emissions no greater than 90% of federal permitting thresholds (restated). · page text not readable (likely needs JavaScript) · https://www.pca.state.mn.us/business-with-us/capped-emission-permit
+- **unreadable** citation · state:MN:program:Capped Emission Permit · Minn. R. ch. 7007 · page text not readable (likely needs JavaScript) · https://www.pca.state.mn.us/business-with-us/capped-emission-permit
+- **unreadable** citation · state:MN:program:Individual State Total Facility Permit · Minn. R. 7007.1000 · page text not readable (likely needs JavaScript) · https://www.pca.state.mn.us/business-with-us/air-permit-types
+- **broken** link · state:MO:program:Permits-by-Rule · Permits-by-Rule · HTTP 503 · https://dnr.mo.gov/air/business-industry/permits/by-rule-construction
+- **not-found** citation · state:MO:program:General construction permits · 10 CSR 10-6.060 · "10-6.060" not on page · https://dnr.mo.gov/air/business-industry/permits/construction
+- **not-found** citation · state:MO:program:De minimis and minor construction permits · 10 CSR 10-6.060 · "10-6.060" not on page · https://dnr.mo.gov/air/business-industry/permits/construction
+- **not-found** citation · state:MO:program:Major NSR (nonattainment) · 10 CSR 10-6.060 · "10-6.060" not on page · https://dnr.mo.gov/document-search/air-permitting-impacts-st-louis-ozone-reclassification-serious-nonattainment
+- **not-found** citation · state:MO:program:PSD · 10 CSR 10-6.060 · "10-6.060" not on page · https://dnr.mo.gov/air/business-industry/permits/construction
+- **unreachable** name · state:MT:agency · Montana Department of Environmental Quality (DEQ) · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://deq.mt.gov/air
+- **unreachable** link · state:MT:agency-permits · Montana Department of Environmental Quality (DEQ) permits page · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://deq.mt.gov/air/assistance
+- **unreachable** link · state:MT:program:Montana Air Quality Permit (MAQP) · Montana Air Quality Permit (MAQP) · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://deq.mt.gov/air/assistance
+- **unreachable** quote · state:MT:program:Montana Air Quality Permit (MAQP) · Any source emitting more than 5 ton/year of lead (Pb) or 25 tons/year of any other pollutant; OR An incinerator of any k · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://deq.mt.gov/air/assistance
+- **unreachable** threshold · state:MT:program:Montana Air Quality Permit (MAQP) · Facilities with the potential to emit more than 5 tons per year of lead or more than 25 tons per year of any other airbo · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://deq.mt.gov/air/assistance
+- **unreachable** citation · state:MT:program:Montana Air Quality Permit (MAQP) · ARM 17.8 Subchapter 7 (ARM 17.8.743) · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://deq.mt.gov/air/assistance
+- **unreachable** link · state:MT:program:De minimis changes · De minimis changes · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://deq.mt.gov/air/assistance
+- **unreachable** threshold · state:MT:program:De minimis changes · DEQ's page states the owner/operator must notify DEQ at least 10 days before beginning a de minimis change (restated). · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://deq.mt.gov/air/assistance
+- **unreachable** citation · state:MT:program:De minimis changes · ARM 17.8.745 · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://deq.mt.gov/air/assistance
+- **unreachable** link · state:MT:program:Registration: Oil and gas well facilities · Registration: Oil and gas well facilities · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://deq.mt.gov/air/assistance
+- **unreachable** threshold · state:MT:program:Registration: Oil and gas well facilities · Oil and gas well registration: for well facilities with potential emissions above 25 tons per year, constructed after No · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://deq.mt.gov/files/Air/AirQuality/Documents/forms/InstructionsMTOGRegistration-01.docx
+- **unreachable** link · state:MT:program:Registration: Oil and gas well facilities · MT DEQ instructions for registering an oil or gas well facility · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://deq.mt.gov/files/Air/AirQuality/Documents/forms/InstructionsMTOGRegistration-01.docx
+- **unreachable** citation · state:MT:program:Registration: Oil and gas well facilities · ARM 17.8 Subchapter 17 (ARM 17.8.1701-17.8.1713) · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://deq.mt.gov/air/assistance
+- **unreachable** link · state:MT:program:Registration: Nonmetallic mineral processing (crushers and screeners) · Registration: Nonmetallic mineral processing (crushers and screeners) · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://deq.mt.gov/air/assistance
+- **unreachable** citation · state:MT:program:Registration: Nonmetallic mineral processing (crushers and screeners) · ARM 17.8 Subchapter 18 (ARM 17.8.1802) · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://deq.mt.gov/air/assistance
+- **unreachable** link · state:MT:program:Registration: Concrete batch plants and asphalt plants · Registration: Concrete batch plants and asphalt plants · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://deq.mt.gov/air/assistance
+- **unreachable** citation · state:MT:program:Registration: Concrete batch plants and asphalt plants · ARM 17.8 Subchapter 18 · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://deq.mt.gov/air/assistance
+- **unreachable** link · state:MT:program:Prevention of Significant Deterioration (PSD) · Prevention of Significant Deterioration (PSD) · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://deq.mt.gov/air/assistance
+- **unreachable** citation · state:MT:program:Prevention of Significant Deterioration (PSD) · ARM 17.8 Subchapter 8 · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://deq.mt.gov/air/assistance
+- **unreachable** link · state:MT:program:Title V Operating Permit · Title V Operating Permit · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://deq.mt.gov/air/assistance
+- **unreachable** quote · state:MT:program:Title V Operating Permit · Emits over 100 tons per year of any criteria pollutant; Emits over 10 tons per year of a single HAP; or Emits over 25 to · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://deq.mt.gov/air/assistance
+- **unreachable** threshold · state:MT:program:Title V Operating Permit · Potential to emit more than 100 tons per year of any criteria pollutant, more than 10 tons per year of any single hazard · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://deq.mt.gov/air/assistance
+- **unreachable** citation · state:MT:program:Title V Operating Permit · ARM 17.8 Subchapter 12 · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://deq.mt.gov/air/assistance
+- **unreachable** link · state:MT:oil-gas:Oil and Gas Well Facility Registration · Oil and Gas Well Facility Registration · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://deq.mt.gov/air/assistance
+- **unreachable** threshold · state:MT:oil-gas:Oil and Gas Well Facility Registration · Register within 60 days of initial well completion; DEQ lists a $500 registration fee and $850 annual fee (restated; con · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://deq.mt.gov/files/Air/AirQuality/Documents/forms/InstructionsMTOGRegistration-01.docx
+- **unreachable** link · state:MT:oil-gas:Oil and Gas Well Facility Registration · MT DEQ instructions for registering an oil or gas well facility · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://deq.mt.gov/files/Air/AirQuality/Documents/forms/InstructionsMTOGRegistration-01.docx
+- **unreachable** citation · state:MT:oil-gas:Oil and Gas Well Facility Registration · ARM 17.8.1701, 17.8.1703, 17.8.1704 · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://deq.mt.gov/air/assistance
+- **unreachable** link · state:MT:form · Stationary Source MAQP Application (2025) · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://deq.mt.gov/files/Air/AirQuality/Documents/Forms/StationaryApp_2025.docx
+- **unreachable** link · state:MT:form · Oil and Gas Registration Form · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://deq.mt.gov/files/Air/AirQuality/Documents/forms/OGRegistrationForm.docx
+- **unreachable** link · state:MT:form · Oil and Gas Registration Instructions · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://deq.mt.gov/files/Air/AirQuality/Documents/forms/InstructionsMTOGRegistration-01.docx
+- **unreachable** link · state:MT:guidance · DEQ Air Permitting Assistance · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://deq.mt.gov/air/assistance
+- **unreachable** link · state:MT:source · Montana DEQ Air Permitting Assistance · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://deq.mt.gov/air/assistance
+- **unreachable** link · state:MT:fees · Permit Application Fees · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://deq.mt.gov/files/Air/AirQuality/Documents/forms/PermitApplicationFees.docx
+- **blocked** name · state:NE:local · Omaha Public Works Department, Air Quality Control Division · HTTP 403 · https://publicworks.cityofomaha.org/oaqc-omaha-air-quality-control/
+- **not-found** citation · state:NE:program:Air General Permits (construction and operating) · Title 129, Chapter 7 · "129" not on page · https://dwee.nebraska.gov/air-general-permit
+- **not-found** name · state:NV:local · Clark County Department of Environment and Sustainability, Division of Air Quality · missing: Environment, Sustainability; page title: Welcome to Clark County, NV · https://www.clarkcountynv.gov/government/departments/environment_and_sustainability/division_of_air_quality/permitting/
+- **unreachable** name · state:NV:local · Northern Nevada Public Health, Air Quality Management Division · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://www.nnph.org/programs-and-services/air-quality/index.php
+- **blocked** name · state:NH:agency · New Hampshire Department of Environmental Services (NHDES) · HTTP 403 · https://www.des.nh.gov/air/industrial-sources
+- **blocked** link · state:NH:agency-permits · New Hampshire Department of Environmental Services (NHDES) permits page · HTTP 403 · https://www.des.nh.gov/air/industrial-sources/permit-guidance
+- **blocked** link · state:NH:program:Temporary Permit (construction) · Temporary Permit (construction) · HTTP 403 · https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/2020-01/ard-17.pdf
+- **blocked** threshold · state:NH:program:Temporary Permit (construction) · Table I examples from ARD-17: fuel-burning devices at or above 10 MMBtu/hr (gas or distillate oil), 4 MMBtu/hr (#4 oil), · HTTP 403 · https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/2020-01/ard-17.pdf
+- **blocked** citation · state:NH:program:Temporary Permit (construction) · Env-A 600 · HTTP 403 · https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/2020-01/ard-17.pdf
+- **blocked** link · state:NH:program:State Permit to Operate · State Permit to Operate · HTTP 403 · https://www.des.nh.gov/air/industrial-sources/permit-guidance
+- **blocked** citation · state:NH:program:State Permit to Operate · Env-A 600 · HTTP 403 · https://www.des.nh.gov/air/industrial-sources/permit-guidance
+- **blocked** link · state:NH:program:General State Permit (GSP): emergency engines · General State Permit (GSP): emergency engines · HTTP 403 · https://www.des.nh.gov/air/industrial-sources/permit-guidance
+- **blocked** citation · state:NH:program:General State Permit (GSP): emergency engines · Env-A 600 · HTTP 403 · https://www.des.nh.gov/air/industrial-sources/permit-guidance
+- **blocked** link · state:NH:program:Permit-by-Notification (PBN): nonmetallic mineral processing · Permit-by-Notification (PBN): nonmetallic mineral processing · HTTP 403 · https://www.des.nh.gov/air/industrial-sources/permit-guidance
+- **blocked** citation · state:NH:program:Permit-by-Notification (PBN): nonmetallic mineral processing · Env-A 600 · HTTP 403 · https://www.des.nh.gov/air/industrial-sources/permit-guidance
+- **blocked** link · state:NH:program:Nonattainment NSR (Ozone Transport Region) · Nonattainment NSR (Ozone Transport Region) · HTTP 403 · https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/nsr-psd-guidance.pdf
+- **blocked** quote · state:NH:program:Nonattainment NSR (Ozone Transport Region) · VOCs – 50 tons per consecutive 12-month period (tpy). NOx – 100 tpy. · HTTP 403 · https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/nsr-psd-guidance.pdf
+- **blocked** citation · state:NH:program:Nonattainment NSR (Ozone Transport Region) · Env-A 618 · HTTP 403 · https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/nsr-psd-guidance.pdf
+- **blocked** link · state:NH:program:Prevention of Significant Deterioration (PSD) · Prevention of Significant Deterioration (PSD) · HTTP 403 · https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/nsr-psd-guidance.pdf
+- **blocked** threshold · state:NH:program:Prevention of Significant Deterioration (PSD) · 100 tpy for listed source categories and 250 tpy for other sources (NO2, CO, SO2, PM); greenhouse gases 100,000 tpy CO2e · HTTP 403 · https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/nsr-psd-guidance.pdf
+- **blocked** citation · state:NH:program:Prevention of Significant Deterioration (PSD) · Env-A 619 · HTTP 403 · https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/nsr-psd-guidance.pdf
+- **blocked** link · state:NH:program:Title V Operating Permit · Title V Operating Permit · HTTP 403 · https://www.des.nh.gov/air/industrial-sources/permit-guidance
+- **blocked** threshold · state:NH:program:Title V Operating Permit · 10 tpy of any one HAP or 25 tpy combined HAPs; 50 tpy VOC; 100 tpy of any criteria pollutant; NOx at 100 tpy in Belknap, · HTTP 403 · https://www.des.nh.gov/air/industrial-sources/permit-guidance
+- **blocked** citation · state:NH:program:Title V Operating Permit · Env-A 600 · HTTP 403 · https://www.des.nh.gov/air/industrial-sources/permit-guidance
+- **blocked** link · state:NH:form · All NHDES Forms · HTTP 403 · https://www.des.nh.gov/document/all-nhdes-forms
+- **blocked** link · state:NH:form · OneStop (Air E-Permitting access) · HTTP 403 · https://www.des.nh.gov/onestop-navigation
+- **blocked** link · state:NH:guidance · ARD-17: New Hampshire's Air Permit Program (2020) · HTTP 403 · https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/2020-01/ard-17.pdf
+- **blocked** link · state:NH:guidance · Permit Guidance · HTTP 403 · https://www.des.nh.gov/air/industrial-sources/permit-guidance
+- **blocked** link · state:NH:guidance · Temporary Permit Guidance (March 2020) · HTTP 403 · https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/temporary-permit-guidance.pdf
+- **blocked** link · state:NH:guidance · Nonattainment NSR and PSD Guidance (March 2020) · HTTP 403 · https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/nsr-psd-guidance.pdf
+- **blocked** link · state:NH:source · NHDES Industrial Sources · HTTP 403 · https://www.des.nh.gov/air/industrial-sources
+- **blocked** link · state:NH:source · NHDES Permit Guidance · HTTP 403 · https://www.des.nh.gov/air/industrial-sources/permit-guidance
+- **blocked** link · state:NH:source · NHDES ARD-17 · HTTP 403 · https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/2020-01/ard-17.pdf
+- **blocked** link · state:NH:source · NHDES NSR/PSD Guidance · HTTP 403 · https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/nsr-psd-guidance.pdf
+- **blocked** link · state:NH:epermitting · OneStop / Air E-Permitting · HTTP 403 · https://www.des.nh.gov/onestop-navigation
+- **not-found** citation · state:NJ:program:Prevention of Significant Deterioration (PSD) · 40 CFR 52.21; N.J.A.C. 7:27-8.11 · "7:27-8.11" not on page · https://www.epa.gov/caa-permitting/clean-air-permitting-new-jersey
+- **not-found** citation · state:NM:program:Notice of Intent (NOI) · 20.2.73 NMAC · "20.2.73" not on page · https://www.env.nm.gov/air-quality/air-quality-oil-and-gas-noi-application-form/
+- **not-found** citation · state:NM:program:Nonattainment Construction Permit · 20.2.79 NMAC · "20.2.79" not on page · https://www.env.nm.gov/air-quality/nonattainment-areas/
+- **not-found** citation · state:NM:oil-gas:Oil and Gas Notice of Intent · 20.2.73 NMAC · "20.2.73" not on page · https://www.env.nm.gov/air-quality/air-quality-oil-and-gas-noi-application-form/
+- **not-found** citation · state:NM:oil-gas:GCP-Oil and Gas · 20.2.72.220 NMAC · "20.2.72.220" not on page · https://www.env.nm.gov/air-quality/air-quality-oil-and-gas-gcp-application-forms/
+- **not-found** citation · state:NM:oil-gas:GCP-6: Oil and Gas Storage Vessels · 20.2.72.220 NMAC · "20.2.72.220" not on page · https://www.env.nm.gov/air-quality/gcp-6-oil-gas-storage-vessels
+- **not-found** citation · state:NM:oil-gas:GCP-TC: Temporary Control Facilities · 20.2.72.220 NMAC · "20.2.72.220" not on page · https://www.env.nm.gov/air-quality/gcp-temporary-control-gcp-tc/
+- **blocked** name · state:NY:agency · New York State Department of Environmental Conservation (NYSDEC) · HTTP 403 · https://dec.ny.gov/environmental-protection/air-quality/controlling-pollution-from-facilities/permits-registrations-fees
+- **blocked** link · state:NY:agency-permits · New York State Department of Environmental Conservation (NYSDEC) permits page · HTTP 403 · https://dec.ny.gov/regulatory/permits-licenses/air/air-pollution-control-permit-program
+- **blocked** link · state:NY:program:Air Facility Registration · Air Facility Registration · HTTP 403 · https://dec.ny.gov/environmental-protection/air-quality/controlling-pollution-from-facilities/permits-registrations-fees
+- **blocked** quote · state:NY:program:Air Facility Registration · Their annual emissions are less than half of the level that would make them a major source. ... Their annual emissions o · HTTP 403 · https://dec.ny.gov/environmental-protection/air-quality/controlling-pollution-from-facilities/permits-registrations-fees
+- **blocked** citation · state:NY:program:Air Facility Registration · 6 NYCRR Subpart 201-4 · HTTP 403 · https://dec.ny.gov/environmental-protection/air-quality/controlling-pollution-from-facilities/permits-registrations-fees
+- **blocked** link · state:NY:program:State Facility Permit · State Facility Permit · HTTP 403 · https://dec.ny.gov/environmental-protection/air-quality/controlling-pollution-from-facilities/permits-registrations-fees
+- **blocked** quote · state:NY:program:State Facility Permit · Their annual emissions exceed 50 percent of the level that would make them a major source, but their potential to emit,  · HTTP 403 · https://dec.ny.gov/environmental-protection/air-quality/controlling-pollution-from-facilities/permits-registrations-fees
+- **blocked** citation · state:NY:program:State Facility Permit · 6 NYCRR Subpart 201-5 · HTTP 403 · https://dec.ny.gov/environmental-protection/air-quality/controlling-pollution-from-facilities/permits-registrations-fees
+- **blocked** link · state:NY:program:Nonattainment New Source Review · Nonattainment New Source Review · HTTP 403 · https://dec.ny.gov/regulatory/permits-licenses/air/air-pollution-control-permit-program/major-or-minor-project
+- **blocked** threshold · state:NY:program:Nonattainment New Source Review · Major source thresholds (tpy) per NYSDEC: NOx 25 and VOC 25 in the severe ozone nonattainment area (Bronx, Kings, Lower  · HTTP 403 · https://dec.ny.gov/regulatory/permits-licenses/air/air-pollution-control-permit-program/major-or-minor-project
+- **blocked** citation · state:NY:program:Nonattainment New Source Review · 6 NYCRR Part 231 · HTTP 403 · https://dec.ny.gov/regulatory/permits-licenses/air/air-pollution-control-permit-program/major-or-minor-project
+- **blocked** link · state:NY:program:Prevention of Significant Deterioration (PSD) · Prevention of Significant Deterioration (PSD) · HTTP 403 · https://dec.ny.gov/regulatory/permits-licenses/air/air-pollution-control-permit-program/major-or-minor-project
+- **blocked** citation · state:NY:program:Prevention of Significant Deterioration (PSD) · 40 CFR 52.21 · HTTP 403 · https://dec.ny.gov/regulatory/permits-licenses/air/air-pollution-control-permit-program/major-or-minor-project
+- **blocked** link · state:NY:program:Title V Facility Permit · Title V Facility Permit · HTTP 403 · https://dec.ny.gov/environmental-protection/air-quality/controlling-pollution-from-facilities/permits-registrations-fees
+- **blocked** threshold · state:NY:program:Title V Facility Permit · Fee cap: up to 7,000 tons per contaminant (restated from DEC). · HTTP 403 · https://dec.ny.gov/environmental-protection/air-quality/controlling-pollution-from-facilities/permits-registrations-fees
+- **blocked** citation · state:NY:program:Title V Facility Permit · 6 NYCRR Subpart 201-6 · HTTP 403 · https://dec.ny.gov/environmental-protection/air-quality/controlling-pollution-from-facilities/permits-registrations-fees
+- **blocked** link · state:NY:form · Air Program Forms and Instructions · HTTP 403 · https://dec.ny.gov/environmental-protection/air-quality/air-program-forms-and-instructions
+- **blocked** link · state:NY:form · Air Facility Registration form and instructions · HTTP 403 · https://dec.ny.gov/sites/default/files/2024-03/regisfrm.pdf
+- **blocked** link · state:NY:guidance · Is This Project Major or Minor (thresholds by area) · HTTP 403 · https://dec.ny.gov/regulatory/permits-licenses/air/air-pollution-control-permit-program/major-or-minor-project
+- **blocked** link · state:NY:guidance · Air Compliance and Emissions (ACE) Reporting · HTTP 403 · https://dec.ny.gov/environmental-protection/air-quality/air-compliance-emissions-reporting
+- **blocked** link · state:NY:source · NYSDEC Air Facility Permits, Registrations, and Fees · HTTP 403 · https://dec.ny.gov/environmental-protection/air-quality/controlling-pollution-from-facilities/permits-registrations-fees
+- **blocked** link · state:NY:source · NYSDEC Air Pollution Control Permit Program · HTTP 403 · https://dec.ny.gov/regulatory/permits-licenses/air/air-pollution-control-permit-program
+- **blocked** link · state:NY:source · NYSDEC Major or Minor Project · HTTP 403 · https://dec.ny.gov/regulatory/permits-licenses/air/air-pollution-control-permit-program/major-or-minor-project
+- **blocked** link · state:NY:fees · 2026 Title V Fees Fact Sheet · HTTP 403 · https://dec.ny.gov/sites/default/files/2026-08/482factsheet.pdf
+- **blocked** name · state:NC:local · Asheville-Buncombe Air Quality Agency · HTTP 403 · https://www.buncombenc.gov/168/Asheville-Buncombe-Air-Quality-Agency
+- **not-found** citation · state:NC:program:Non-Title V construction and operation permit (Small permit) · 15A NCAC 02Q .0300 · "0300" not on page · https://www.deq.nc.gov/environmental-assistance-and-customer-service/permit-handbook-documents/2016-revisions/daq-construct-operate/download
+- **not-found** citation · state:NC:program:Synthetic Minor permit · 15A NCAC 02Q .0315 · "0315" not on page · https://www.deq.nc.gov/environmental-assistance-and-customer-service/permit-handbook-documents/2016-revisions/daq-construct-operate/download
+- **not-found** citation · state:NC:program:Prevention of Significant Deterioration (PSD) · 15A NCAC 02D .0530 · "0530" not on page · https://www.deq.nc.gov/about/divisions/air-quality/air-quality-permitting/nsr-permitting
+- **not-found** citation · state:NC:program:Nonattainment NSR · 15A NCAC 02D .0531 · "0531" not on page · https://www.deq.nc.gov/about/divisions/air-quality/air-quality-permitting/nsr-permitting
+- **not-found** citation · state:ND:program:Title V Permit to Operate · NDAC 33.1-15-14-06 · "33.1-15-14-06" not on page · https://deq.nd.gov/AQ/permitting/Operating.aspx
+- **not-found** citation · state:OH:oil-gas:Well-site production GP 12.1 / 12.2 (legacy) · OAC 3745-31-29 · "3745-31-29" not on page · https://epa.ohio.gov/wps/portal/gov/epa/divisions-and-offices/air-pollution-control/permitting/general-permits-oil-and-gas-well-site-production-operations
+- **not-found** citation · state:OH:oil-gas:Well-site production GP 12.3.1 (small flare) / 12.3.2 (large flare) · OAC 3745-31-29 · "3745-31-29" not on page · https://epa.ohio.gov/wps/portal/gov/epa/divisions-and-offices/air-pollution-control/permitting/general-permits-oil-and-gas-well-site-production-operations
+- **not-found** citation · state:OH:oil-gas:Natural gas compressor station GPs · OAC 3745-31-29 · "3745-31-29" not on page · https://epa.ohio.gov/wps/portal/gov/epa/divisions-and-offices/air-pollution-control/permitting/general-permits-natural-gas-compressor-stations-and-similar-facilities
+- **not-found** citation · state:OK:program:PSD-Major Source Permit (Tier III) · OAC 252:100-8 Part 7; OAC 252:100-8-31 · "252:100-8-31" not on page · https://oklahoma.gov/content/dam/ok/en/deq/documents/executive-offices/Environmental%20Permit%20Assistance%20Guide.pdf
+- **not-found** citation · state:OK:program:Major Source / Part 70 Permit (Tier II) · OAC 252:100-8; OAC 252:100-8-2 · "252:100-8-2" not on page · https://oklahoma.gov/content/dam/ok/en/deq/documents/executive-offices/Environmental%20Permit%20Assistance%20Guide.pdf
+- **not-found** citation · state:OR:program:Oregon Title V Operating Permit · OAR 340 Division 218 · "218" not on page · https://www.oregon.gov/deq/aq/aqPermits/Pages/TVrule.aspx
+- **not-found** citation · state:PA:program:Request for Determination (RFD) · 25 Pa. Code 127.14(c) · "127.14" not on page · https://www.pa.gov/services/dep/request-for-determination-rfd-for-online-rfd-users
+- **not-found** citation · state:PA:program:Plan Approval · 25 Pa. Code Chapter 127, Subchapter B · "127" not on page · https://www.pa.gov/agencies/dep/programs-and-services/business/air-quality-permits/plan-apps
+- **not-found** citation · state:PA:program:State-Only Operating Permit (natural minor and synthetic minor) · 25 Pa. Code Chapter 127, Subchapter F · "127" not on page · https://www.pa.gov/services/dep/air/apply-for-an-air-quality-operator-permit
+- **unreadable** citation · state:PA:program:Prevention of Significant Deterioration (PSD) · 25 Pa. Code Chapter 127, Subchapter D (127.81-127.83) · PDF has no extractable text · http://files.dep.state.pa.us/Air/AirQuality/AQPortalFiles/Permits/docs/FLM_MOU_signed.pdf
+- **not-found** citation · state:PA:program:Title V Operating Permit · 25 Pa. Code Chapter 127, Subchapters F and G · "127" not on page · https://www.pa.gov/services/dep/air/apply-for-an-air-quality-operator-permit
+- **not-found** citation · state:PA:oil-gas:GP-5: Natural Gas Compression and/or Processing Facilities · 2700-PM-BAQ0267 · "2700-PM-BAQ0267" not on page · http://www.depgreenport.state.pa.us/elibrary/GetFolder?FolderID=8904
+- **blocked** name · state:RI:agency · Rhode Island Department of Environmental Management (DEM) · HTTP 403 · https://dem.ri.gov/environmental-protection-bureau/air-resources/air-permitting
+- **not-found** citation · state:RI:program:General Permit for an Emergency Generator · 250-RICR-120-05-9, §9.7.5-9.7.6 · "9.7.5-9.7.6" not on page · https://dem.ri.gov/sites/g/files/xkgbur861/files/programs/air/documents/gpegapp.pdf
+- **not-found** citation · state:RI:program:Major Source Permits in Nonattainment Areas · 250-RICR-120-05-9, §9.8 · "9.8" not on page · https://dem.ri.gov/environmental-protection-bureau/air-resources/air-permits/preconstruction-permits
+- **not-found** citation · state:SC:program:Construction permit exemptions · S.C. Regulation 61-62.1, Section II(B) · "61-62.1" not on page · https://des.sc.gov/sites/des/files/Library/CR-010877.pdf
+- **blocked** link · state:SC:program:Registration Permits (e.g., fuel combustion) · Registration Permits (e.g., fuel combustion) · HTTP 403 · https://des.sc.gov/programs/bureau-air-quality/air-quality-permits/fuel-combustion-operations
+- **blocked** threshold · state:SC:program:Registration Permits (e.g., fuel combustion) · Boilers burning fuels other than natural gas or propane: 30 million Btu/hr heat input capacity for a single boiler and 1 · HTTP 403 · https://des.sc.gov/programs/bureau-air-quality/air-quality-permits/fuel-combustion-operations
+- **blocked** citation · state:SC:program:Registration Permits (e.g., fuel combustion) · S.C. Regulation 61-62.1, Section II(I) · HTTP 403 · https://des.sc.gov/programs/bureau-air-quality/air-quality-permits/fuel-combustion-operations
+- **not-found** citation · state:SC:program:Construction Permit (state and synthetic minor) · S.C. Regulation 61-62.1, Section II(A) and II(E) (synthetic minor) · "61-62.1" not on page · https://des.sc.gov/programs/bureau-air-quality/air-permitting/construction-permits-air
+- **not-found** citation · state:SC:program:Conditional Major Operating Permit · S.C. Regulation 61-62.1, Section II(E) and II(G); renewals under II(H) · "61-62.1" not on page · https://des.sc.gov/programs/bureau-air-quality/air-permitting/operating-permits-air
+- **not-found** citation · state:SC:program:Prevention of Significant Deterioration (PSD) · S.C. Regulation 61-62.5, Standard No. 7 · "61-62.5" not on page · https://www.epa.gov/caa-permitting/clean-air-act-permitting-south-carolina
+- **not-found** citation · state:SC:program:Nonattainment NSR · S.C. Regulation 61-62.5, Standard No. 7.1 · "7.1" not on page · https://www.epa.gov/caa-permitting/clean-air-act-permitting-south-carolina
+- **blocked** link · state:SC:guidance · Fuel Combustion Operations · HTTP 403 · https://des.sc.gov/programs/bureau-air-quality/air-quality-permits/fuel-combustion-operations
+- **blocked** link · state:SC:guidance · Concrete Plants · HTTP 403 · https://des.sc.gov/programs/bureau-air-quality/air-quality-permits/concrete-plants
+- **blocked** link · state:SC:source · SCDES Fuel Combustion Operations · HTTP 403 · https://des.sc.gov/programs/bureau-air-quality/air-quality-permits/fuel-combustion-operations
+- **blocked** link · state:SC:source · SCDES Concrete Plants · HTTP 403 · https://des.sc.gov/programs/bureau-air-quality/air-quality-permits/concrete-plants
+- **not-found** citation · state:SD:program:Construction Permit · ARSD 74:36:20 · "74:36:20" not on page · https://danr.sd.gov/Environment/AirQuality/PermitForms/Forms/Construction%2021.docx
+- **not-found** citation · state:SD:program:Minor Source Operating Permit · ARSD 74:36:04 · "74:36:04" not on page · https://danr.sd.gov/Environment/AirQuality/PermitForms/default.aspx
+- **not-found** citation · state:SD:program:Title V (Part 70) Operating Permit · ARSD 74:36:05 · "74:36:05" not on page · https://danr.sd.gov/Environment/AirQuality/PermitForms/default.aspx
+- **blocked** name · state:TN:agency · Tennessee Department of Environment and Conservation (TDEC) · HTTP 403 · https://www.tn.gov/environment/air.html
+- **blocked** link · state:TN:agency-permits · Tennessee Department of Environment and Conservation (TDEC) permits page · HTTP 403 · https://www.tn.gov/environment/permits/air.html
+- **blocked** name · state:TN:local · Knox County Department of Air Quality Management · HTTP 403 · https://www.knoxcounty.org/airquality/
+- **blocked** link · state:TN:program:Exempt and insignificant activities · Exempt and insignificant activities · HTTP 403 · https://www.tn.gov/content/dam/tn/environment/air/documents/apc_general-permitting-information.pdf
+- **blocked** threshold · state:TN:program:Exempt and insignificant activities · Insignificant status (PBR-listed federal rule sources): uncontrolled PTE below 5 TPY per criteria pollutant and below 1, · HTTP 403 · https://www.tn.gov/content/dam/tn/environment/air/documents/apc_general-permitting-information.pdf
+- **blocked** citation · state:TN:program:Exempt and insignificant activities · Rule 1200-03-09-.04 · HTTP 403 · https://www.tn.gov/content/dam/tn/environment/air/documents/apc_general-permitting-information.pdf
+- **blocked** link · state:TN:program:Permit by Rule (PBR) · Permit by Rule (PBR) · HTTP 403 · https://www.tn.gov/environment/permits/air/permit-by-rule.html
+- **blocked** citation · state:TN:program:Permit by Rule (PBR) · Rule 1200-03-09-.07 · HTTP 403 · https://www.tn.gov/environment/permits/air/permit-by-rule.html
+- **blocked** link · state:TN:program:General Permits · General Permits · HTTP 403 · https://www.tn.gov/environment/permits/air/general.html
+- **blocked** threshold · state:TN:program:General Permits · G00003: concrete batch plants with emissions under 10 tons/year (restated from TDEC). · HTTP 403 · https://www.tn.gov/environment/permits/air/general.html
+- **blocked** link · state:TN:program:Construction Permit (minor NSR) · Construction Permit (minor NSR) · HTTP 403 · https://www.tn.gov/environment/permits/air/construction.html
+- **blocked** citation · state:TN:program:Construction Permit (minor NSR) · Rule 1200-03-09-.01(1) · HTTP 403 · https://www.tn.gov/environment/permits/air/construction.html
+- **blocked** link · state:TN:program:Non-Title V Operating Permit (true minor or conditional major) · Non-Title V Operating Permit (true minor or conditional major) · HTTP 403 · https://www.tn.gov/environment/permits/air/operating.html
+- **blocked** citation · state:TN:program:Non-Title V Operating Permit (true minor or conditional major) · Rule 1200-03-09 · HTTP 403 · https://www.tn.gov/environment/permits/air/operating.html
+- **blocked** link · state:TN:program:Prevention of Significant Deterioration (PSD) · Prevention of Significant Deterioration (PSD) · HTTP 403 · https://www.tn.gov/content/dam/tn/environment/air/documents/apc_general-permitting-information.pdf
+- **blocked** threshold · state:TN:program:Prevention of Significant Deterioration (PSD) · 100 TPY for listed industrial categories or 250 TPY for all other categories (restated from TDEC's August 2025 workshop) · HTTP 403 · https://www.tn.gov/content/dam/tn/environment/air/documents/apc_general-permitting-information.pdf
+- **blocked** citation · state:TN:program:Prevention of Significant Deterioration (PSD) · Rule 1200-03-09 · HTTP 403 · https://www.tn.gov/content/dam/tn/environment/air/documents/apc_general-permitting-information.pdf
+- **blocked** link · state:TN:program:Nonattainment NSR · Nonattainment NSR · HTTP 403 · https://www.tn.gov/content/dam/tn/environment/air/documents/apc_general-permitting-information.pdf
+- **blocked** threshold · state:TN:program:Nonattainment NSR · Generally 100 TPY of the nonattainment pollutant or its designated precursors (restated). · HTTP 403 · https://www.tn.gov/content/dam/tn/environment/air/documents/apc_general-permitting-information.pdf
+- **blocked** citation · state:TN:program:Nonattainment NSR · Rule 1200-03-09 · HTTP 403 · https://www.tn.gov/content/dam/tn/environment/air/documents/apc_general-permitting-information.pdf
+- **blocked** link · state:TN:program:Title V Operating Permit · Title V Operating Permit · HTTP 403 · https://www.tn.gov/content/tn/environment/permits/air/operating/title5.html
+- **blocked** threshold · state:TN:program:Title V Operating Permit · 10 tpy of any HAP, 25 tpy of combined HAPs, or 100 tpy of any regulated air pollutant (restated from TDEC's Air Permits  · HTTP 403 · https://www.tn.gov/content/tn/environment/permits/air/operating/title5.html
+- **blocked** citation · state:TN:program:Title V Operating Permit · Rule 1200-03-09 · HTTP 403 · https://www.tn.gov/content/tn/environment/permits/air/operating/title5.html
+- **blocked** link · state:TN:regulation · Fees (non-Title V fee rulemaking) · HTTP 403 · https://www.tn.gov/content/dam/tn/environment/air/documents/publicnotices/apc_ppo-chapter-1200-03-26-non-title-v-fees-signature-copy.pdf
+- **blocked** citation · state:TN:regulation · Rule 1200-03-26 · HTTP 403 · https://www.tn.gov/content/dam/tn/environment/air/documents/publicnotices/apc_ppo-chapter-1200-03-26-non-title-v-fees-signature-copy.pdf
+- **blocked** link · state:TN:form · Construction Permit page (application checklists) · HTTP 403 · https://www.tn.gov/environment/permits/air/construction.html
+- **blocked** link · state:TN:form · General Permits (NOI forms) · HTTP 403 · https://www.tn.gov/environment/permits/air/general.html
+- **blocked** link · state:TN:form · HAP list · HTTP 403 · https://www.tn.gov/content/dam/tn/environment/air/documents/apcmoved/permit_air_hap-list.pdf
+- **blocked** link · state:TN:guidance · Air Pollution Permitting Workshop: General Permitting Information (August 2025) · HTTP 403 · https://www.tn.gov/content/dam/tn/environment/air/documents/apc_general-permitting-information.pdf
+- **blocked** link · state:TN:guidance · Air Permits in Tennessee · HTTP 403 · https://www.tn.gov/environment/permits/air.html
+- **blocked** link · state:TN:guidance · Air Notices and Hearings · HTTP 403 · https://www.tn.gov/environment/ppo/air.html
+- **blocked** link · state:TN:source · TDEC Air Permits in Tennessee · HTTP 403 · https://www.tn.gov/environment/permits/air.html
+- **blocked** link · state:TN:source · TDEC Construction Permits · HTTP 403 · https://www.tn.gov/environment/permits/air/construction.html
+- **blocked** link · state:TN:source · TDEC General Permits · HTTP 403 · https://www.tn.gov/environment/permits/air/general.html
+- **blocked** link · state:TN:source · TDEC Permitting Workshop (August 2025) · HTTP 403 · https://www.tn.gov/content/dam/tn/environment/air/documents/apc_general-permitting-information.pdf
+- **unreachable** name · state:TX:agency · Texas Commission on Environmental Quality (TCEQ) · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/
+- **unreachable** link · state:TX:agency-permits · Texas Commission on Environmental Quality (TCEQ) permits page · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/air_permits.html
+- **unreachable** name · state:TX:local · Local air pollution control programs · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/local_programs.html
+- **unreachable** link · state:TX:program:De minimis facilities · De minimis facilities · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/newsourcereview/de_minimis.html
+- **unreachable** threshold · state:TX:program:De minimis facilities · Materials and Usage List examples: 50 gal/yr cleaning and stripping solvents, 100 gal/yr coatings, 1,000 lb/yr dyes, 2,5 · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/downloads/assistance/publications/rg-404.pdf
+- **unreachable** link · state:TX:program:De minimis facilities · TCEQ RG-404 (2011) · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/downloads/assistance/publications/rg-404.pdf
+- **unreachable** citation · state:TX:program:De minimis facilities · 30 TAC §116.119(a) · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/newsourcereview/de_minimis.html
+- **unreachable** link · state:TX:program:Permits by Rule (PBR) · Permits by Rule (PBR) · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/permitbyrule/air_pbr_index.html
+- **unreachable** quote · state:TX:program:Permits by Rule (PBR) · An operation may qualify for a permit by rule (PBR) authorization if it emits less than: 250 tons per year (tpy) of carb · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/assets/public/permitting/air/factsheets/permit-factsheet.pdf
+- **unreachable** threshold · state:TX:program:Permits by Rule (PBR) · Per facility, under 30 TAC 106.4(a)(1): 250 tpy or less of NOx and CO; 25 tpy or less of VOC, PM, SO2, and any other con · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/assets/public/permitting/air/Guidance/NewSourceReview/PermitsByRule/6244.pdf
+- **unreachable** link · state:TX:program:Permits by Rule (PBR) · TCEQ Air Permitting Fact Sheet RG-616 (revised January 2026) · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/assets/public/permitting/air/factsheets/permit-factsheet.pdf
+- **unreachable** link · state:TX:program:Permits by Rule (PBR) · TCEQ PBR Certification Fact Sheet (APDG 6244, July 2014) · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/assets/public/permitting/air/Guidance/NewSourceReview/PermitsByRule/6244.pdf
+- **unreachable** citation · state:TX:program:Permits by Rule (PBR) · 30 TAC Chapter 106 · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/permitbyrule/air_pbr_index.html
+- **unreachable** link · state:TX:program:Standard Permits · Standard Permits · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/newsourcereview/standard
+- **unreachable** citation · state:TX:program:Standard Permits · 30 TAC Chapter 116, Subchapter F · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/newsourcereview/standard
+- **unreachable** link · state:TX:program:Case-by-case NSR permit · Case-by-case NSR permit · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/newsourcereview/air_nsrpermits.html
+- **unreachable** citation · state:TX:program:Case-by-case NSR permit · 30 TAC Chapter 116, Subchapter B · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/newsourcereview/air_nsrpermits.html
+- **unreachable** link · state:TX:program:Flexible permits · Flexible permits · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/newsourcereview/flexible_permit.html
+- **unreachable** citation · state:TX:program:Flexible permits · 30 TAC Chapter 116 · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/newsourcereview/flexible_permit.html
+- **unreachable** link · state:TX:program:Prevention of Significant Deterioration (PSD) · Prevention of Significant Deterioration (PSD) · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/guidance/newsourcereview/ghg/ghg-permitting.html
+- **unreachable** quote · state:TX:program:Prevention of Significant Deterioration (PSD) · Named: A stationary source category listed in 40 CFR 51.166(b)(1) with the potential to emit (PTE) 100 tons per year (tp · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/downloads/permitting/air/publications/nsr/factsheets/rg-636-factsheet-psd-na.pdf/@@download/file/rg-636-factsheet-psd-na.pdf
+- **unreachable** threshold · state:TX:program:Prevention of Significant Deterioration (PSD) · Named (listed) source categories: PTE of 100 tpy or more. Other sources: PTE of 250 tpy or more. Significant emission ra · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/downloads/permitting/air/publications/nsr/factsheets/rg-635-factsheet-psd-na-sigemiss.pdf/@@download/file/rg-635-factsheet-psd-na-sigemiss.pdf
+- **unreachable** link · state:TX:program:Prevention of Significant Deterioration (PSD) · TCEQ Fact Sheet RG-636 (revised May 2024) · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/downloads/permitting/air/publications/nsr/factsheets/rg-636-factsheet-psd-na.pdf/@@download/file/rg-636-factsheet-psd-na.pdf
+- **unreachable** link · state:TX:program:Prevention of Significant Deterioration (PSD) · TCEQ Fact Sheet RG-635 (Aug 2024) · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/downloads/permitting/air/publications/nsr/factsheets/rg-635-factsheet-psd-na-sigemiss.pdf/@@download/file/rg-635-factsheet-psd-na-sigemiss.pdf
+- **unreachable** citation · state:TX:program:Prevention of Significant Deterioration (PSD) · 30 TAC Chapter 116; GHG thresholds at 30 TAC 116.164(a) · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/guidance/newsourcereview/ghg/ghg-permitting.html
+- **unreachable** link · state:TX:program:Nonattainment review · Nonattainment review · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/downloads/permitting/air/publications/nsr/factsheets/rg-636-factsheet-psd-na.pdf/@@download/file/rg-636-factsheet-psd-na.pdf
+- **unreachable** threshold · state:TX:program:Nonattainment review · Ozone (VOC/NOx) major source thresholds: Marginal/Moderate 100 tpy; Serious 50 tpy; Severe 25 tpy. Minimum offset ratios · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/downloads/permitting/air/publications/nsr/factsheets/rg-635-factsheet-psd-na-sigemiss.pdf/@@download/file/rg-635-factsheet-psd-na-sigemiss.pdf
+- **unreachable** link · state:TX:program:Nonattainment review · TCEQ Fact Sheet RG-635 (Aug 2024) · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/downloads/permitting/air/publications/nsr/factsheets/rg-635-factsheet-psd-na-sigemiss.pdf/@@download/file/rg-635-factsheet-psd-na-sigemiss.pdf
+- **unreachable** citation · state:TX:program:Nonattainment review · 30 TAC Chapter 116 · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/downloads/permitting/air/publications/nsr/factsheets/rg-636-factsheet-psd-na.pdf/@@download/file/rg-636-factsheet-psd-na.pdf
+- **unreachable** link · state:TX:program:Federal Operating Permits (Title V): SOP and GOP · Federal Operating Permits (Title V): SOP and GOP · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/titlev/air_oppermits_v.html
+- **unreachable** threshold · state:TX:program:Federal Operating Permits (Title V): SOP and GOP · 10 tpy of a single HAP or 25 tpy of combined HAPs; 100 tpy or more of any other contaminant in attainment counties. Nona · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/downloads/assistance/publications/rg-404.pdf
+- **unreachable** link · state:TX:program:Federal Operating Permits (Title V): SOP and GOP · TCEQ RG-404 (2011) · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/downloads/assistance/publications/rg-404.pdf
+- **unreachable** citation · state:TX:program:Federal Operating Permits (Title V): SOP and GOP · 30 TAC Chapter 122; major source definition at 30 TAC 122.10(13) · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/titlev/air_oppermits_v.html
+- **unreachable** link · state:TX:oil-gas:PBR 106.352: Oil and Gas Handling and Production Facilities · PBR 106.352: Oil and Gas Handling and Production Facilities · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/permitbyrule/subchapter-o/oil_and_gas.html
+- **unreachable** citation · state:TX:oil-gas:PBR 106.352: Oil and Gas Handling and Production Facilities · 30 TAC §106.352 · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/permitbyrule/subchapter-o/oil_and_gas.html
+- **unreachable** link · state:TX:oil-gas:PBR 106.359: Planned MSS at Oil and Gas Facilities · PBR 106.359: Planned MSS at Oil and Gas Facilities · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/permitbyrule/subchapter-o/mss-oil-gas.html
+- **unreachable** citation · state:TX:oil-gas:PBR 106.359: Planned MSS at Oil and Gas Facilities · 30 TAC §106.359 · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/permitbyrule/subchapter-o/mss-oil-gas.html
+- **unreachable** link · state:TX:oil-gas:Subchapter O PBRs for oil and gas · Subchapter O PBRs for oil and gas · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/permitbyrule/subchapter-o/index.html
+- **unreachable** citation · state:TX:oil-gas:Subchapter O PBRs for oil and gas · 30 TAC Chapter 106, Subchapter O · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/permitbyrule/subchapter-o/index.html
+- **unreachable** link · state:TX:oil-gas:Air Quality Standard Permit for Oil and Gas Facilities · Air Quality Standard Permit for Oil and Gas Facilities · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/newsourcereview/chemical/oil_and_gas_sp.html
+- **unreachable** link · state:TX:oil-gas:GOP No. 511: Oil and Gas General Operating Permit · GOP No. 511: Oil and Gas General Operating Permit · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/titlev/generalpermits/gop_no_511.html
+- **unreachable** link · state:TX:oil-gas:GOP No. 514: Oil and Gas General Operating Permit · GOP No. 514: Oil and Gas General Operating Permit · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/titlev/generalpermits/gop_no_514.html
+- **unreachable** link · state:TX:oil-gas:Barnett Shale and Eagle Ford Shale information · Barnett Shale and Eagle Ford Shale information · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/airquality/barnettshale
+- **unreachable** link · state:TX:regulation · Public Notice · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/rules/state/39/r39hp.html
+- **unreachable** citation · state:TX:regulation · 30 TAC Chapter 39 · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/rules/state/39/r39hp.html
+- **unreachable** link · state:TX:regulation · General Air Quality Rules · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/rules/state/statehp.html
+- **unreachable** citation · state:TX:regulation · 30 TAC Chapter 101 · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/rules/state/statehp.html
+- **unreachable** link · state:TX:regulation · Permits by Rule (Exemptions from Permitting) · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/rules/state/statehp.html
+- **unreachable** citation · state:TX:regulation · 30 TAC Chapter 106 · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/rules/state/statehp.html
+- **unreachable** link · state:TX:regulation · Visible Emissions and Particulate Matter · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/rules/state/111/r1hp.html
+- **unreachable** citation · state:TX:regulation · 30 TAC Chapter 111 · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/rules/state/111/r1hp.html
+- **unreachable** link · state:TX:regulation · Sulfur Compounds · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/rules/state/112/r2hp.html
+- **unreachable** citation · state:TX:regulation · 30 TAC Chapter 112 · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/rules/state/112/r2hp.html
+- **unreachable** link · state:TX:regulation · Toxic Materials (incl. NESHAP/MACT incorporation) · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/rules/state/113/r3hp.html
+- **unreachable** citation · state:TX:regulation · 30 TAC Chapter 113 · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/rules/state/113/r3hp.html
+- **unreachable** link · state:TX:regulation · Volatile Organic Compounds · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/rules/state/115/r5hp.html
+- **unreachable** citation · state:TX:regulation · 30 TAC Chapter 115 · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/rules/state/115/r5hp.html
+- **unreachable** link · state:TX:regulation · Permits for New Construction or Modification · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/rules/state/statehp.html
+- **unreachable** citation · state:TX:regulation · 30 TAC Chapter 116 · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/rules/state/statehp.html
+- **unreachable** link · state:TX:regulation · Nitrogen Compounds · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/rules/state/117/r7hp.html
+- **unreachable** citation · state:TX:regulation · 30 TAC Chapter 117 · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/rules/state/117/r7hp.html
+- **unreachable** link · state:TX:regulation · Federal Operating Permits Program · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/rules/state/122/r12hp.html
+- **unreachable** citation · state:TX:regulation · 30 TAC Chapter 122 · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/rules/state/122/r12hp.html
+- **unreachable** link · state:TX:form · Application and Registration Forms for Air Permits · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/forms/forms-index
+- **unreachable** link · state:TX:form · NSR forms and guidance · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/nav/nsr_forms_forms.html
+- **unreachable** link · state:TX:form · NSR Application Tools · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/guidance/newsourcereview/nsrapp-tools.html
+- **unreachable** link · state:TX:form · TCEQ forms search · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/publications/search_forms.html
+- **unreachable** link · state:TX:guidance · Types of New Source Review Authorizations · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/guidance/authorize.html
+- **unreachable** link · state:TX:guidance · RG-616 Air Permit Fact Sheet (rev. Jan 2026) · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/assets/public/permitting/air/factsheets/permit-factsheet.pdf
+- **unreachable** link · state:TX:guidance · Before You Build · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/newsourcereview/before.html
+- **unreachable** link · state:TX:guidance · Oil and Gas Facilities: Air Compliance Information · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/assistance/industry/oil-and-gas/oilgas_air.html
+- **unreachable** link · state:TX:guidance · Title V Program Applicability · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/titlev/pro_applicability.html
+- **unreachable** link · state:TX:guidance · Air Dispersion Modeling · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/modeling/modeling-index
+- **unreachable** link · state:TX:guidance · Public Notice for Air Permit Applications · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/bilingual/publicnotice-airpermits
+- **unreachable** link · state:TX:guidance · Current Air Permitting Policy and Guidance Memos · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/memos/air-memos-all
+- **unreachable** link · state:TX:source · TCEQ Air Permitting home · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/air_permits.html
+- **unreachable** link · state:TX:source · TCEQ Types of NSR Authorizations · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/guidance/authorize.html
+- **unreachable** link · state:TX:source · TCEQ Oil and Gas Air Compliance · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/assistance/industry/oil-and-gas/oilgas_air.html
+- **unreachable** link · state:TX:source · TCEQ Title V Operating Permits · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/titlev/air_oppermits_v.html
+- **unreachable** link · state:TX:source · TCEQ RG-616 · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/assets/public/permitting/air/factsheets/permit-factsheet.pdf
+- **unreachable** link · state:TX:source · TCEQ 30 TAC air rules index · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/rules/state/statehp.html
+- **unreachable** link · state:TX:source · TCEQ RG-636 PSD and Nonattainment Fact Sheet (May 2024) · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/downloads/permitting/air/publications/nsr/factsheets/rg-636-factsheet-psd-na.pdf/@@download/file/rg-636-factsheet-psd-na.pdf
+- **unreachable** link · state:TX:source · TCEQ RG-635 PSD/NA Significant Emissions Fact Sheet (Aug 2024) · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/downloads/permitting/air/publications/nsr/factsheets/rg-635-factsheet-psd-na-sigemiss.pdf/@@download/file/rg-635-factsheet-psd-na-sigemiss.pdf
+- **unreachable** link · state:TX:source · TCEQ PBR Certification Fact Sheet (6244) · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/assets/public/permitting/air/Guidance/NewSourceReview/PermitsByRule/6244.pdf
+- **unreachable** link · state:TX:fees · Fees for Air Permitting · UND_ERR_CONNECT_TIMEOUT · https://www.tceq.texas.gov/permitting/air/fees
+- **unreachable** name · state:UT:agency · Utah Department of Environmental Quality (DEQ) · UND_ERR_CONNECT_TIMEOUT · https://deq.utah.gov/air-quality/general-permitting-information-air-quality
+- **unreachable** link · state:UT:agency-permits · Utah Department of Environmental Quality (DEQ) permits page · UND_ERR_CONNECT_TIMEOUT · https://deq.utah.gov/daq/nsr-permitting
+- **unreachable** link · state:UT:program:Small Source Exemption · Small Source Exemption · UND_ERR_CONNECT_TIMEOUT · https://deq.utah.gov/air-quality/new-source-review-exemptions-from-permitting-air-quality
+- **unreachable** threshold · state:UT:program:Small Source Exemption · Less than 5 tons per year of each of PM10, SO2, CO, NOx, and VOC (verbatim phrase on DAQ page: 'Emits less than 5 tons p · UND_ERR_CONNECT_TIMEOUT · https://deq.utah.gov/air-quality/new-source-review-exemptions-from-permitting-air-quality
+- **unreachable** citation · state:UT:program:Small Source Exemption · R307-401-9 · UND_ERR_CONNECT_TIMEOUT · https://deq.utah.gov/air-quality/new-source-review-exemptions-from-permitting-air-quality
+- **unreachable** link · state:UT:program:Permit by Rule: emission units and source categories · Permit by Rule: emission units and source categories · UND_ERR_CONNECT_TIMEOUT · https://deq.utah.gov/air-quality/air-quality-laws-and-rules
+- **unreachable** citation · state:UT:program:Permit by Rule: emission units and source categories · R307-431; R307-432 · UND_ERR_CONNECT_TIMEOUT · https://deq.utah.gov/air-quality/air-quality-laws-and-rules
+- **unreachable** link · state:UT:program:Approval Order (New Source Review) · Approval Order (New Source Review) · UND_ERR_CONNECT_TIMEOUT · https://deq.utah.gov/air-quality/general-permitting-information-air-quality
+- **unreachable** citation · state:UT:program:Approval Order (New Source Review) · R307-401 · UND_ERR_CONNECT_TIMEOUT · https://deq.utah.gov/air-quality/general-permitting-information-air-quality
+- **unreachable** link · state:UT:program:Permits: Nonattainment and Maintenance Areas · Permits: Nonattainment and Maintenance Areas · UND_ERR_CONNECT_TIMEOUT · https://deq.utah.gov/air-quality/air-quality-laws-and-rules
+- **unreachable** citation · state:UT:program:Permits: Nonattainment and Maintenance Areas · R307-403 · UND_ERR_CONNECT_TIMEOUT · https://deq.utah.gov/air-quality/air-quality-laws-and-rules
+- **unreachable** link · state:UT:program:Permits: Major Sources in Attainment or Unclassified Areas (PSD) · Permits: Major Sources in Attainment or Unclassified Areas (PSD) · UND_ERR_CONNECT_TIMEOUT · https://deq.utah.gov/air-quality/air-quality-laws-and-rules
+- **unreachable** citation · state:UT:program:Permits: Major Sources in Attainment or Unclassified Areas (PSD) · R307-405 · UND_ERR_CONNECT_TIMEOUT · https://deq.utah.gov/air-quality/air-quality-laws-and-rules
+- **unreachable** link · state:UT:program:Operating Permit (Title V) · Operating Permit (Title V) · UND_ERR_CONNECT_TIMEOUT · https://deq.utah.gov/air-quality/general-permitting-information-air-quality
+- **unreachable** quote · state:UT:program:Operating Permit (Title V) · 10 tons per year of any hazardous air pollutant ... 25 tons per year of any combination of hazardous air pollutants ...  · UND_ERR_CONNECT_TIMEOUT · https://deq.utah.gov/air-quality/general-permitting-information-air-quality
+- **unreachable** citation · state:UT:program:Operating Permit (Title V) · R307-415 · UND_ERR_CONNECT_TIMEOUT · https://deq.utah.gov/air-quality/general-permitting-information-air-quality
+- **unreachable** link · state:UT:oil-gas:Oil and Gas Industry equipment rules (R307-501 to R307-511) · Oil and Gas Industry equipment rules (R307-501 to R307-511) · UND_ERR_CONNECT_TIMEOUT · https://deq.utah.gov/air-quality/air-quality-laws-and-rules
+- **unreachable** citation · state:UT:oil-gas:Oil and Gas Industry equipment rules (R307-501 to R307-511) · R307-501 through R307-511 · UND_ERR_CONNECT_TIMEOUT · https://deq.utah.gov/air-quality/air-quality-laws-and-rules
+- **unreadable** citation · state:UT:regulation · R307-401 · page text not readable (likely needs JavaScript) · https://rules.utah.gov/publicat/code/r307/r307-401.htm
+- **unreadable** citation · state:UT:regulation · R307-505 · page text not readable (likely needs JavaScript) · https://rules.utah.gov/publicat/code/r307/r307-505.htm
+- **unreadable** citation · state:UT:regulation · R307-509 · page text not readable (likely needs JavaScript) · https://rules.utah.gov/publicat/code/r307/r307-509.htm
+- **unreachable** link · state:UT:guidance · NSR Exemptions from Permitting · UND_ERR_CONNECT_TIMEOUT · https://deq.utah.gov/air-quality/new-source-review-exemptions-from-permitting-air-quality
+- **unreachable** link · state:UT:source · Utah DAQ General Permitting Information · UND_ERR_CONNECT_TIMEOUT · https://deq.utah.gov/air-quality/general-permitting-information-air-quality
+- **unreachable** link · state:UT:source · Utah DAQ NSR Exemptions · UND_ERR_CONNECT_TIMEOUT · https://deq.utah.gov/air-quality/new-source-review-exemptions-from-permitting-air-quality
+- **unreachable** link · state:UT:source · Utah DAQ Laws and Rules · UND_ERR_CONNECT_TIMEOUT · https://deq.utah.gov/air-quality/air-quality-laws-and-rules
+- **blocked** name · state:VA:agency · Virginia Department of Environmental Quality (DEQ) · HTTP 403 · https://www.deq.virginia.gov/news-info/shortcuts/permits/air
+- **blocked** link · state:VA:agency-permits · Virginia Department of Environmental Quality (DEQ) permits page · HTTP 403 · https://www.deq.virginia.gov/news-info/shortcuts/permits/air
+- **blocked** link · state:VA:program:General Permits · General Permits · HTTP 403 · https://www.deq.virginia.gov/news-info/shortcuts/permits/air
+- **blocked** citation · state:VA:program:General Permits · 9VAC5-510 and related general permit chapters · HTTP 403 · https://www.deq.virginia.gov/news-info/shortcuts/permits/air
+- **blocked** link · state:VA:program:Minor New Source Review Permit · Minor New Source Review Permit · HTTP 403 · https://www.deq.virginia.gov/news-info/shortcuts/permits/air
+- **blocked** threshold · state:VA:program:Minor New Source Review Permit · Facilities under 100 tpy of any criteria pollutant (restated from DEQ). · HTTP 403 · https://www.deq.virginia.gov/news-info/shortcuts/permits/air
+- **blocked** citation · state:VA:program:Minor New Source Review Permit · 9VAC5-80 Article 6 (9VAC5-80-1100 et seq.) · HTTP 403 · https://www.deq.virginia.gov/news-info/shortcuts/permits/air
+- **blocked** link · state:VA:program:State Major Permit · State Major Permit · HTTP 403 · https://www.deq.virginia.gov/news-info/shortcuts/permits/air
+- **blocked** threshold · state:VA:program:State Major Permit · More than 100 tpy but less than 250 tpy of a criteria pollutant and not in the 28 listed categories (restated from DEQ). · HTTP 403 · https://www.deq.virginia.gov/news-info/shortcuts/permits/air
+- **blocked** citation · state:VA:program:State Major Permit · 9VAC5-80 Article 6 · HTTP 403 · https://www.deq.virginia.gov/news-info/shortcuts/permits/air
+- **blocked** link · state:VA:program:State Operating Permit (SOP) · State Operating Permit (SOP) · HTTP 403 · https://www.deq.virginia.gov/news-info/shortcuts/permits/air
+- **blocked** citation · state:VA:program:State Operating Permit (SOP) · 9VAC5-80 Article 5 (9VAC5-80-840, -1020) · HTTP 403 · https://www.deq.virginia.gov/news-info/shortcuts/permits/air
+- **blocked** link · state:VA:program:Prevention of Significant Deterioration (PSD) · Prevention of Significant Deterioration (PSD) · HTTP 403 · https://www.deq.virginia.gov/news-info/shortcuts/permits/air
+- **blocked** threshold · state:VA:program:Prevention of Significant Deterioration (PSD) · 250 tpy of any regulated pollutant, or 100 tpy for the 28 listed categories, or 100,000 tpy CO2e (restated from DEQ's Ai · HTTP 403 · https://www.deq.virginia.gov/news-info/shortcuts/permits/air
+- **blocked** citation · state:VA:program:Prevention of Significant Deterioration (PSD) · 9VAC5-80 Article 8; 9VAC5-85 Part III · HTTP 403 · https://www.deq.virginia.gov/news-info/shortcuts/permits/air
+- **blocked** link · state:VA:program:Nonattainment NSR · Nonattainment NSR · HTTP 403 · https://www.deq.virginia.gov/news-info/shortcuts/permits/air
+- **blocked** threshold · state:VA:program:Nonattainment NSR · Northern Virginia Ozone Nonattainment Area (Ozone Transport Region): 100 tpy NOx and/or 50 tpy VOC (restated). · HTTP 403 · https://www.deq.virginia.gov/news-info/shortcuts/permits/air
+- **blocked** citation · state:VA:program:Nonattainment NSR · 9VAC5-80 Article 9 (9VAC5-80-2010) · HTTP 403 · https://www.deq.virginia.gov/news-info/shortcuts/permits/air
+- **blocked** link · state:VA:program:Case-by-case MACT (Article 7) · Case-by-case MACT (Article 7) · HTTP 403 · https://www.deq.virginia.gov/news-info/shortcuts/permits/air
+- **blocked** threshold · state:VA:program:Case-by-case MACT (Article 7) · Controlled emissions of 10 tpy of any single HAP or 25 tpy combined (restated from DEQ). · HTTP 403 · https://www.deq.virginia.gov/news-info/shortcuts/permits/air
+- **blocked** citation · state:VA:program:Case-by-case MACT (Article 7) · 9VAC5-80 Article 7 (9VAC5-80-1440, -1460) · HTTP 403 · https://www.deq.virginia.gov/news-info/shortcuts/permits/air
+- **blocked** link · state:VA:program:Title V Operating Permit · Title V Operating Permit · HTTP 403 · https://www.deq.virginia.gov/news-info/shortcuts/permits/air
+- **blocked** citation · state:VA:program:Title V Operating Permit · 9VAC5-80 Article 1 (9VAC5-80-50 et seq.) · HTTP 403 · https://www.deq.virginia.gov/news-info/shortcuts/permits/air
+- **blocked** link · state:VA:form · DEQ Air Permit Forms (Form 7, Form 805, general permit forms, fee form) · HTTP 403 · https://www.deq.virginia.gov/permits/air/forms
+- **blocked** link · state:VA:guidance · Air Permits (overview and processing times) · HTTP 403 · https://www.deq.virginia.gov/news-info/shortcuts/permits/air
+- **blocked** link · state:VA:source · Virginia DEQ Air Permits · HTTP 403 · https://www.deq.virginia.gov/news-info/shortcuts/permits/air
+- **unreachable** link · state:VA:epermitting · Virginia Permit Transparency (DEQ) · UNABLE_TO_VERIFY_LEAF_SIGNATURE · https://permits.virginia.gov/Agency/Deq
+- **blocked** name · state:WA:local · Yakima Regional Clean Air Agency · HTTP 403 · https://www.yakimacleanair.org/
+- **not-found** citation · state:WA:program:Notice of Construction (NOC) Order of Approval · WAC 173-400-110; WAC 173-460 · "173-460" not on page · https://ecology.wa.gov/regulations-permits/permits-certifications/air-quality-permits/notice-of-construction-permit
+- **not-found** citation · state:WI:program:Operation Permit (non-Part 70 minor and synthetic minor) · NR 407 · "407" not on page · https://dnr.wisconsin.gov/topic/SmallBusiness/PermitTypes.html
+- **not-found** citation · state:WI:program:Title V (Part 70) Operation Permit · NR 407 · "407" not on page · https://dnr.wisconsin.gov/topic/SmallBusiness/PermitTypes.html
+- **not-found** citation · state:WY:oil-gas:Oil and Gas Production Facilities Permitting Guidance (BACT) · W.S. 35-11-801(e); WAQSR Ch. 6, Sec. 2 · "35-11-801" not on page · https://deq.wyoming.gov/2016/05/deq-continues-to-be-air-quality-leader-with-release-of-oil-and-gas-guidance-document/
+- **other-paragraph** cfr-quote · tool-rule-text:camPost1990 · Emission limitations or standards proposed by the Administrator after November 15, 1990 pursuant to section 111 or 112 o · found in § 64.2(b)(i), cited (b)(1)(i) · https://www.ecfr.gov/current/title-40/section-64.2#p-64.2(b)(1)(i)
+- **other-paragraph** cfr-quote · tool-rule-text:camContinuous · Emission limitations or standards for which a part 70 or 71 permit specifies a continuous compliance determination metho · found in § 64.2(b)(vi), cited (b)(1)(vi) · https://www.ecfr.gov/current/title-40/section-64.2#p-64.2(b)(1)(vi)
+- **blocked** link · converter:g-hp-hr-to-lb-hr · 40 CFR 60.4233 (NSPS JJJJ emission standards, expressed in g/HP-hr) · HTTP 429 · https://www.ecfr.gov/current/title-40/section-60.4233
+- **blocked** link · tool:permit-finder · 40 CFR Part 60, Subparts IIII (CI) and JJJJ (SI) · HTTP 429 · https://www.ecfr.gov/current/title-40/part-60/subpart-JJJJ
+- **blocked** link · tool:permit-finder · 40 CFR Part 63, Subparts HH and HHH · HTTP 429 · https://www.ecfr.gov/current/title-40/part-63/subpart-HH
+- **blocked** link · tool:permit-finder · 40 CFR Part 63, Subpart DDDDD · HTTP 429 · https://www.ecfr.gov/current/title-40/part-63/subpart-DDDDD
+- **blocked** link · tool:permit-finder · 40 CFR 60.18; 40 CFR 63.11 · HTTP 429 · https://www.ecfr.gov/current/title-40/section-60.18
